@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": 1796385621659,
+  "generatedAt": 1796386867317,
   "count": 50000,
   "list": [
     {
@@ -75158,20 +75158,6 @@
       "evidence_text": "应该没人比我玩的开了吧👹🫠我福不黑不信你看",
       "reporters": 0,
       "published_at": 1793028104878,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "twiaslz",
-      "x_user_id": "1910137141570740225",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"应该没人\" on tweet"
-      ],
-      "evidence_text": "小苹果",
-      "reporters": 0,
-      "published_at": 1793021535348,
       "published_tier": "auto"
     },
     {
@@ -733036,6 +733022,20 @@
       "evidence_text": "比她好看的没她骚0rr9比她骚的没她好看  2",
       "reporters": 2,
       "published_at": 1784990228650,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "mkkzmyfzrsc32f",
+      "x_user_id": "2071141393049763840",
+      "verdict_label": "porn_bot",
+      "confidence": 1,
+      "category": "porn",
+      "reasons": [
+        "reported"
+      ],
+      "evidence_text": "30+的b0rv体制内老师 玩的就是返差 C Z",
+      "reporters": 1,
+      "published_at": 1784990228531,
       "published_tier": "auto"
     }
   ]
