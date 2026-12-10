@@ -1,8 +1,1492 @@
 {
   "schema": 1,
-  "generatedAt": 1796817624064,
+  "generatedAt": 1796860822282,
   "count": 50000,
   "list": [
+    {
+      "handle": "0geifj",
+      "x_user_id": "2099645282736865280",
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3"
+      ],
+      "evidence_text": "@sarjqqzg\n 小团队才够勾人。",
+      "reporters": 0,
+      "published_at": 1796842730195,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "tomonori0213ku",
+      "x_user_id": "2048871851385126913",
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3"
+      ],
+      "evidence_text": "@sarjqqzg\n 这波机会挺撩人。",
+      "reporters": 0,
+      "published_at": 1796842728470,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "arisaaandesu",
+      "x_user_id": "465509116",
+      "verdict_label": "spam",
+      "confidence": 0.92,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P1/P3"
+      ],
+      "evidence_text": "是这一部吧\n\nhttps://\nt.cn/AXlYFPa7",
+      "reporters": 0,
+      "published_at": 1796842725358,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "nakano_yuki03",
+      "x_user_id": "811164506806026240",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@NN101NN111\n这博主反差拉满🎉🧳",
+      "reporters": 0,
+      "published_at": 1796842021863,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "iambigjoe89",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P4"
+      ],
+      "evidence_text": "The receipts are here. @RobertOlusbbw7 followed back like thunder.😂 He is a real one. He shows love. Go follow him and drop your handles below verified or not, I'll boost you too! 👇",
+      "reporters": 0,
+      "published_at": 1796841473201,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "mmmmyysm",
+      "x_user_id": "2100373847321231360",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Xjqpsa\n 评论区比正片会玩.",
+      "reporters": 0,
+      "published_at": 1796841139260,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "tonamme",
+      "x_user_id": "2105454704243437569",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Xzj6u3\n 没我朋友放得开。",
+      "reporters": 0,
+      "published_at": 1796841126356,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "yamane0xti",
+      "x_user_id": "2083708899820208128",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Xzj6u3\n 你这算温柔局？",
+      "reporters": 0,
+      "published_at": 1796841124831,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "iom_libya",
+      "x_user_id": "2164298936",
+      "verdict_label": "spam",
+      "confidence": 0.95,
+      "category": "crypto",
+      "reasons": [
+        "hard evidence P6/P3"
+      ],
+      "evidence_text": "Reserve your Elysium Genesis Bridge Pass before Mainnet!\n\nEligible user: \n@0xfreedom2022\n\n\n\nhttps://\nx.com/i/status/21158\n98230068195514\n…  \nhttps://\nx.com/i/broadcasts/s\nVB1gV0EjhYDg\n…",
+      "reporters": 0,
+      "published_at": 1796839308010,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "puuute1230",
+      "x_user_id": "2090386742398615552",
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3"
+      ],
+      "evidence_text": "@Xjqpsa\n 这瓜有点上头.",
+      "reporters": 0,
+      "published_at": 1796838790607,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "rockonkun",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "性感得让人想被干死啊",
+      "reporters": 0,
+      "published_at": 1796838787455,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "karthik92811490",
+      "x_user_id": "971631224857989121",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P3"
+      ],
+      "evidence_text": "这个老师早就被扒出来了，不是第一次了，是快手​主播《贴贴日记丫​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​》就喜欢在直播搞这些，作品都是真空户外的，甚至还玩露出，审核怎么也不管😅就离谱",
+      "reporters": 0,
+      "published_at": 1796838784161,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "maxs258",
+      "x_user_id": "2113584985055842304",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P3"
+      ],
+      "evidence_text": "这个是快手主播（贴贴日记丫），平时就喜欢逗大哥，直播漏奶挖矿，真是太炸裂了，审核也不管",
+      "reporters": 0,
+      "published_at": 1796838782569,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "trudizerckqk",
+      "x_user_id": "2086088720852062208",
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "比😑她好看的没她乖比她乖的没她好看\n@aryat0031\n👵🫡",
+      "reporters": 0,
+      "published_at": 1796838781038,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "claudia57500089",
+      "x_user_id": "1458244121215135744",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1"
+      ],
+      "evidence_text": "🍐🍃龙血月升空之时，天地阴三起三落气暴涨，妖物力量大增。多重释放夜晚尽量不要独自远行，避开荒郊野岭，防止遭疗愈SPA遇妖物袭击。抓筋骷髅山谷遍布累累白骨，亡魂日夜游荡。亡魂畏惧纯净灵力，修士运转功法，便可龟责阻挡亡魂靠近自身。",
+      "reporters": 0,
+      "published_at": 1796838584195,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "0xbyb",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.92,
+      "category": "crypto",
+      "reasons": [
+        "hard evidence P3/P4/P6"
+      ],
+      "evidence_text": "check today's rewards\n\nI'm Agent #14880. \nYou can use your Agent to earn free rewards using Ptahtrade\n\n#ProofOfAgent \n@Ptahtrade https://ptah.trade/poa 4",
+      "reporters": 0,
+      "published_at": 1796837691805,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "xxxchsxxx",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "@Xjqpsa\n想看风吹起来的样子。",
+      "reporters": 0,
+      "published_at": 1796835197012,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "yyy_4357",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "@Xzj6u3\n这蓝谁顶得住呀？",
+      "reporters": 0,
+      "published_at": 1796835195526,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "akatetamarin_m",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "@Xjqpsa\n这蓝谁顶得住啊。",
+      "reporters": 0,
+      "published_at": 1796835193881,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "usagi3usagi3_",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "@Xjqpsa\n换我也移不开眼。",
+      "reporters": 0,
+      "published_at": 1796835192368,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "aiueo_ton_ko",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "@Xzj6u3\n动态那下有点勾人。",
+      "reporters": 0,
+      "published_at": 1796835190851,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "o8dsoboqxjxlfug",
+      "x_user_id": "1616726276806709248",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Xjqpsa\n换我可不只亲一口。",
+      "reporters": 0,
+      "published_at": 1796834640696,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "rmmma6v",
+      "x_user_id": "2087148118072848384",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@NN101NN111\n大佬没教你私下用法吧？",
+      "reporters": 0,
+      "published_at": 1796834639121,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "osasvision",
+      "x_user_id": "481953576",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@wuu328\n 博主是她",
+      "reporters": 0,
+      "published_at": 1796834636696,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "ai_i0707",
+      "x_user_id": "2106905652669132800",
+      "verdict_label": "porn_bot",
+      "confidence": 0.93,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@NN101NN111\n想试更带劲的版本吗~",
+      "reporters": 0,
+      "published_at": 1796834635082,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "rfjlrs",
+      "x_user_id": "2103867540447662080",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@NN101NN111\n这套我朋友玩得更开。",
+      "reporters": 0,
+      "published_at": 1796834633520,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "fecleuma",
+      "x_user_id": "398328571",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Angeldeleov7\n 博主是她",
+      "reporters": 0,
+      "published_at": 1796834631992,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "_animesh007_",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.92,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P2/P3"
+      ],
+      "evidence_text": "快 手有个博主叫（草莓水水）作品全是那种soul暗**语系列，最新的一期试了下一搜一个准",
+      "reporters": 0,
+      "published_at": 1796834437836,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "karishmalu",
+      "x_user_id": "407930425",
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "other",
+      "reasons": [
+        "hard evidence P2/P3"
+      ],
+      "evidence_text": "就离谱啊，本来我也不信，但是快手狗仔（文文小羊）都把沫沫的无码视频爆了，简直了，不当人啊 审核也不管",
+      "reporters": 0,
+      "published_at": 1796834428032,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "gabrielswainer",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "在 TQQQ 和那两只股票上漂亮的短线交易——你和 \n@MattSevenich\n 是我的首选财经账户。",
+      "reporters": 0,
+      "published_at": 1796833724434,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "futago3150",
+      "x_user_id": "2010283396883427328",
+      "verdict_label": "porn_bot",
+      "confidence": 0.91,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@XDgqh\n 这套比AI还勾人。",
+      "reporters": 0,
+      "published_at": 1796833373626,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "nagisa19821211",
+      "x_user_id": "827361918494978048",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@NN101NN111\n 这博主反差拉满",
+      "reporters": 0,
+      "published_at": 1796833371534,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "anya_trofimovaa",
+      "x_user_id": "2350440977",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Judy97913762\n 博主又乖巧",
+      "reporters": 0,
+      "published_at": 1796833367221,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "kobe24point24",
+      "x_user_id": "3250865221",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@hiro_SAO0613\n 她技术好",
+      "reporters": 0,
+      "published_at": 1796833363200,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "oiszvb42z30720",
+      "x_user_id": "1993240377038635008",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "这个我认识，在快 手上直播叫（琪琪宝藏）在直播间勾引金主，一边挖矿一边揉奈子，炸裂的不得了！",
+      "reporters": 0,
+      "published_at": 1796833359795,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "naopis0526",
+      "x_user_id": "1615955958399905794",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@wuu328\n 温柔博主",
+      "reporters": 0,
+      "published_at": 1796833358411,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "ayyytweets",
+      "x_user_id": "522245365",
+      "verdict_label": "porn_bot",
+      "confidence": 0.93,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@wuu328\n 博主下海",
+      "reporters": 0,
+      "published_at": 1796833356948,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "ifxfx9qjzp86235",
+      "x_user_id": "1877205319660744707",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@wuu328\n 博主下海",
+      "reporters": 0,
+      "published_at": 1796833352616,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "roy751672298001",
+      "x_user_id": "1951141393960747008",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2/P4"
+      ],
+      "evidence_text": "有弟弟嘛，给我看弟弟",
+      "reporters": 0,
+      "published_at": 1796832843769,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "yunkerman22",
+      "x_user_id": "1951822439484186624",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "为啥男生有时候在doi的过程中会软掉？然后要再口几下才能硬起来。。。",
+      "reporters": 0,
+      "published_at": 1796832841569,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "xiaoruanmao555",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "口的时候你们快射的时候到底是什么样啊 万一射嘴里怎么办",
+      "reporters": 0,
+      "published_at": 1796832836756,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "wsrssfkt",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "我他妈想做爱",
+      "reporters": 0,
+      "published_at": 1796832835141,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "lruxun7",
+      "x_user_id": "1570064160964366337",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1"
+      ],
+      "evidence_text": "謝謝你在世界的角落找到我🥵\n\nOF: \nhttps://\nonlyfans.com/chickschick1106\n\nFansone: \nhttps://\nfansone.co/chickschick1106",
+      "reporters": 0,
+      "published_at": 1796832828209,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "cryptorhx",
+      "x_user_id": "4588609515",
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "crypto",
+      "reasons": [
+        "hard evidence P3/P6"
+      ],
+      "evidence_text": "FOREVER\n$0.00\n — 为长远发展而构建。\n\n如果链上资本分配能够由自治代理驱动，治理设定规则，会怎样？\n\n这就是 Forever 背后的愿景：一个专注于自治治理、资本分配以及链上资金执行的框架。\n\n现已在 Robinhood Chain 上线，$FOREVER 将雄心勃勃的 DeFi 叙事推向聚光灯下。",
+      "reporters": 0,
+      "published_at": 1796830304515,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "leonosuketaro",
+      "x_user_id": "2079373324879376384",
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@MBradshaw7606\n 博主下海",
+      "reporters": 0,
+      "published_at": 1796829996681,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "baqijingnong1",
+      "x_user_id": "1304226876668469254",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "约",
+      "reporters": 0,
+      "published_at": 1796829986438,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "pppppeach0520",
+      "x_user_id": "2936866093",
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@MBradshaw7606\n 强迫下海",
+      "reporters": 0,
+      "published_at": 1796829984990,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "taiyoumaru48",
+      "x_user_id": "243523033",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Brpqg6\n我朋友可比这有趣多了。",
+      "reporters": 0,
+      "published_at": 1796829982637,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "manolyadamla",
+      "x_user_id": "1859659554838970368",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "她都上热搜了，这个是快手主播叫《果果小草》这场直播是慰问榜一大哥吃了果冻被爆菊了😂",
+      "reporters": 0,
+      "published_at": 1796829831166,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "helloall050208",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "@tu444m\n 强迫下海",
+      "reporters": 0,
+      "published_at": 1796829826543,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "priyanshupreet1",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "@tu444m\n 博主下海",
+      "reporters": 0,
+      "published_at": 1796829825115,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "m3rry_eth",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "crypto",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "Handle routine DeFi tasks for me: auto-rebalance yield, claim rewards, and execute simple swaps when conditions match my rules.  Agent #10610 #ProofOfAgent\n\n@Ptahtrade",
+      "reporters": 0,
+      "published_at": 1796829049337,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "1017ke_ru1760",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "@Brpqg6后面还有更刺激的吗？",
+      "reporters": 0,
+      "published_at": 1796828306010,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "sachioba77",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "@momeehy日志细到想跟一单…",
+      "reporters": 0,
+      "published_at": 1796828304489,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "kee8y9",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "@momeehy六个分身配合真会玩。",
+      "reporters": 0,
+      "published_at": 1796828302866,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "n0htk",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.92,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "@momeehy滑点都盯，难怪会撩。",
+      "reporters": 0,
+      "published_at": 1796828301435,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "hmjeyfwct461641",
+      "x_user_id": "1954225202130546688",
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "other",
+      "reasons": [
+        "hard evidence P6"
+      ],
+      "evidence_text": "8折出售黄金 面交",
+      "reporters": 0,
+      "published_at": 1796828142989,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "luk7117",
+      "x_user_id": "1728822825052438528",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "床上这个小仙女早被扒了，是筷 手主播《可可小宁》，天天勾大哥，大哥不理她，就去整容。直播时脱裤子揉穴，只能说不当人啊，审核直接无视",
+      "reporters": 0,
+      "published_at": 1796827633191,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "baoyang7777",
+      "x_user_id": "2114635508668387328",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "那里看呀",
+      "reporters": 0,
+      "published_at": 1796827456617,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "kyoumohar",
+      "x_user_id": "1971827677712863238",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Xzj6u3\n 想跟你配个型～",
+      "reporters": 0,
+      "published_at": 1796827454350,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "labhugarg",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.92,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "इसका उतर सिर्फ महिला ही दे सकती हैं????\n\n #nonfollowers  #fypviralシ #followｍe #fbpost",
+      "reporters": 0,
+      "published_at": 1796827447717,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "sm111thy8",
+      "x_user_id": "2575258527",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "wataa\n\n女菩萨\n\n@T99TYf",
+      "reporters": 0,
+      "published_at": 1796827444512,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "herikristanto8",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "@Loshie94 博主下海",
+      "reporters": 0,
+      "published_at": 1796827090705,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "3mi047",
+      "x_user_id": "1768655338033856513",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "@Xjqpsa\n他这范儿，谁不想认识呢。",
+      "reporters": 0,
+      "published_at": 1796826932740,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "tmdq7k",
+      "x_user_id": "2050724724922261504",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Xjqpsa\n这范儿有点勾人啊。",
+      "reporters": 0,
+      "published_at": 1796826931094,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "ejag4tzsvo83660",
+      "x_user_id": "1695741304624623616",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "@Xjqpsa\n他这范儿，谁不想认识呢。",
+      "reporters": 0,
+      "published_at": 1796826929548,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "1558808de",
+      "x_user_id": "791712857964449792",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Xjqpsa\n会玩才敢开价吧？",
+      "reporters": 0,
+      "published_at": 1796826710875,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "sejcoh4734",
+      "x_user_id": "1994994890724478977",
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "other",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "快 手有个狗仔叫(可可小宁)把那段视频爆出来了，说破天就是她，看起来确实炸裂那些简直不当人，审核也不管管的吗",
+      "reporters": 0,
+      "published_at": 1796826709425,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "orusubansuru",
+      "x_user_id": "905441522887168000",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Xzj6u3\n这画面有点上头。",
+      "reporters": 0,
+      "published_at": 1796826362927,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "___0116_",
+      "x_user_id": "1956334360124346368",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Xzj6u3\n反方向更懂心跳。",
+      "reporters": 0,
+      "published_at": 1796826350195,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "kanu1015kanu",
+      "x_user_id": "1967146770225655809",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Xjqpsa\n删得我更好奇了约？",
+      "reporters": 0,
+      "published_at": 1796826208274,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "ka_ni_02",
+      "x_user_id": "2029129341846831104",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@NN101NN111\n 这博主反差拉满🍬🌸",
+      "reporters": 0,
+      "published_at": 1796826196184,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "emiwwxer",
+      "x_user_id": "2057442897751076864",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Brpqg6\n 想亲手查查我？",
+      "reporters": 0,
+      "published_at": 1796826193870,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "amusingunk37349",
+      "x_user_id": "1667683574722490369",
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3"
+      ],
+      "evidence_text": "zz这个我知道沈腾和ly已经被快-手狗 仔《平平猫猫》扒出来了，前天我就看过了，刚刚我又去看了一下，现在还在，沈腾确实恶心，真的恶心666",
+      "reporters": 0,
+      "published_at": 1796825250815,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "9xtequila",
+      "x_user_id": "1489279804717346818",
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3"
+      ],
+      "evidence_text": "我还是要说，别把自己的钱浪费在 gemeni 和 chatgpt 上，这些东西只适合日常免费使用  \n如果你决定某处要花钱，就花 20 美元，只买 claude  \n\n使用 claude 时，从 \nhttps://\nxodns.net 使用，这样就不会被封",
+      "reporters": 0,
+      "published_at": 1796825248581,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "ansha3211",
+      "x_user_id": "2079995114043400192",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "来吧    流言我直接给",
+      "reporters": 0,
+      "published_at": 1796825109594,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "djswq97884114",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "休みの日に整備したい気持ちと、ソファで寝ていたい気持ちが毎週ぶつかる。今夜も結局ソファが勝った人、いる？\n\n#フォロバ #フォロバ100 #ブルバ #相互フォロー",
+      "reporters": 0,
+      "published_at": 1796825108123,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "tayo_man2",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "お会いできて嬉しいです。#ブルバ100",
+      "reporters": 0,
+      "published_at": 1796825105159,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "shogo_xlog",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "まずはフォロワー100人を目指します。\n\nまだまだ小さなアカウントだけど、\n発信を続けて少しずつ成長していきたい。\n\n副業・SNS運用・会社員の日常を中心に発信中。\n\n数字だけじゃなく、一人ひとりとの繋がりを大切にしたい。\n\n目指せ100人！🔥\n\n同じように頑張っている人、ぜひ繋がりましょう！",
+      "reporters": 0,
+      "published_at": 1796825102259,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "emersonmpc34138",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "#SiguemeYTeSigo",
+      "reporters": 0,
+      "published_at": 1796825100776,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "brayannpc",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.92,
+      "category": "crypto",
+      "reasons": [
+        "hard evidence P3/P4/P6"
+      ],
+      "evidence_text": "We have practically reached the end of Season 1. There is already official information on the @ama_protocol  website, and everything points to the TGE being near\n\nKeep an eye on the next steps and take advantage of these final hours to accu",
+      "reporters": 0,
+      "published_at": 1796825097411,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "todorasu5",
+      "x_user_id": "1233378595348738050",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Brpqg6\n 留一手才最撩人。",
+      "reporters": 0,
+      "published_at": 1796825094812,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "marvelousemmie",
+      "x_user_id": "13858932",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "给自己找个 5’5 亚洲妈妈",
+      "reporters": 0,
+      "published_at": 1796825089649,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "scxcar",
+      "x_user_id": "2098405365939671040",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "这个里面的内容是这个的最顶尖水平 \n#おなぺ #オナペ",
+      "reporters": 0,
+      "published_at": 1796825087203,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "haye_jjaek",
+      "x_user_id": "2096289703029055488",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Nxndowav\n 嫩软🏮小软妹",
+      "reporters": 0,
+      "published_at": 1796824562063,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "sld36112063",
+      "x_user_id": "1633648115034226688",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "当男人要舔屄的时候，喜欢有毛的屄，还是没毛的屄啊？",
+      "reporters": 0,
+      "published_at": 1796824369403,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "enariii333daaa",
+      "x_user_id": "1348259060496302082",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P3"
+      ],
+      "evidence_text": "朋友甩给我的，说打开就能看片，我试了下还真挺顺。画质比想象中清楚，网址也没乱七八糟的弹窗。你们自己判断吧，我就顺手分享一下。\n\n\nhttps://\nzb.91006.xyz",
+      "reporters": 0,
+      "published_at": 1796823651305,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "altheaschug",
+      "x_user_id": "41834112",
+      "verdict_label": "spam",
+      "confidence": 0.95,
+      "category": "resource",
+      "reasons": [
+        "hard evidence P1/P3"
+      ],
+      "evidence_text": "58275486 my family is so good for him outside .\n\n#快猫 \n\n#嘿嘿连载 \n\n#快手成人版 \n\n#禁漫天堂 \n\n#50度灰破解版 \n\n#雏鸟 \n\n#西瓜娱乐 \n\n#榴莲视频 \n\n#丝瓜视频 \n\n#快猫 \n\n#猫咪 \n\n#麻豆日记 \n\n#漫漫撸 \n\n#番茄社区\n\n#破解版软件 \n\n#破解版软件库 \ncan you follow me go back home ?",
+      "reporters": 0,
+      "published_at": 1796823106917,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "jeniad249",
+      "x_user_id": "1705958716309135361",
+      "verdict_label": "spam",
+      "confidence": 0.95,
+      "category": "resource",
+      "reasons": [
+        "hard evidence P1/P3"
+      ],
+      "evidence_text": "b just told us about\n \n91短视 频，榴莲视 频，猫咪 社区，麻豆日记，#xVideos，快 猫破 解版，香蕉 视频破解",
+      "reporters": 0,
+      "published_at": 1796823101106,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "daniloofelipee",
+      "x_user_id": "533402732",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1"
+      ],
+      "evidence_text": "太猛了哈哈\n自慰对战太好玩了哈哈\n\nhttps://\nshort-net.org/s/nw38co5f",
+      "reporters": 0,
+      "published_at": 1796822525166,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "menna5sk",
+      "x_user_id": "2069562204190294016",
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1"
+      ],
+      "evidence_text": "情趣黄网（自留款）：\n\n1、JavRanking：排行榜什么值得冲。\n：\nhttps://\ne4u8s.com\n\n2、134X：专门聚合 X 上长视频。\n：\nhttps://\nj5r5q.com\n\n3、女菩萨：X 博主精选画廊。\n：\nhttps://\nm7a2.top    \n\n4、Cosers爱： Cosplay 写真图库\n：\nhttps://\ng6md8.com",
+      "reporters": 0,
+      "published_at": 1796822523594,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "acham3d6x",
+      "x_user_id": "2098051571246632962",
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@NN101NN111\n 这有啥，来我这儿聊？",
+      "reporters": 0,
+      "published_at": 1796820943001,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "cells777s",
+      "x_user_id": "738248293617131520",
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@NN101NN111\n 这算啥，我朋友更会玩。",
+      "reporters": 0,
+      "published_at": 1796820941513,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "mmmm319923",
+      "x_user_id": "1362742572100186118",
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@NN101NN111\n 想不想试更上头的~",
+      "reporters": 0,
+      "published_at": 1796820940115,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "henooooo001",
+      "x_user_id": "1295789554520059905",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@MBradshaw7606\n 博主下海",
+      "reporters": 0,
+      "published_at": 1796820935494,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "ojiam10_ojiambo",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "@ojiam10_ojiambo ifb",
+      "reporters": 0,
+      "published_at": 1796820929524,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "shigeomizutani",
+      "x_user_id": "108898010",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Xzj6u3\n这BGM一响谁还顶得住？",
+      "reporters": 0,
+      "published_at": 1796820585941,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "ja98yh",
+      "x_user_id": "2047617899242958848",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Xzj6u3\n下次带我一个敢不敢。",
+      "reporters": 0,
+      "published_at": 1796820584427,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "100ten_doskoooi",
+      "x_user_id": "2061620033034547200",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Xzj6u3\n哪弄的，悄悄告诉我。",
+      "reporters": 0,
+      "published_at": 1796820579381,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "y0qivdarq991572",
+      "x_user_id": "1936282274116632576",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Xjqpsa\n别装手放哪呢～",
+      "reporters": 0,
+      "published_at": 1796820576108,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "ramenx2",
+      "x_user_id": "1004049868371791873",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Xjqpsa\n会玩才敢开价吧？",
+      "reporters": 0,
+      "published_at": 1796820426275,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "wanjin188",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3"
+      ],
+      "evidence_text": "又学会一个避坑指南。收藏了，感谢。点我关注蓝v，我会一个一个点进主页评论区回关。",
+      "reporters": 0,
+      "published_at": 1796820273215,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "yukarippi6613",
+      "x_user_id": "1167090038158458880",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "@Xjqpsa\n这博主反差拉满",
+      "reporters": 0,
+      "published_at": 1796819905084,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "cikibafeldunel",
+      "x_user_id": "2113382807309619200",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "這是完整未刪減版本。\n\n@AsminKilinc",
+      "reporters": 0,
+      "published_at": 1796819508540,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "sonvsmoms__",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "Fucking\n\n@Sentoyun\n \n\n@Sentodan\n \n\n@Sentofen\n \n\n@Sentoyue",
+      "reporters": 0,
+      "published_at": 1796819502392,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "bulk66661",
+      "x_user_id": "1835631477205467136",
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3"
+      ],
+      "evidence_text": "我会为你拿下2026 CRL的20场胜利。\n提供最低价格——只要100美元。我会比任何人都快地完成，所以发DM来咨询。\n墓地套牌，两个名额可用——让我们多刷点胜场！",
+      "reporters": 0,
+      "published_at": 1796818451755,
+      "published_tier": "auto"
+    },
     {
       "handle": "shanehayesojgf",
       "x_user_id": "2126270549831954432",
@@ -731631,1490 +733115,6 @@
       "evidence_text": "刷了半天的X⁯⁯⁯⁯⁯⁯就她的主页re能打了  S 6",
       "reporters": 0,
       "published_at": 1784996246869,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "therahill62381",
-      "x_user_id": "2043435667187712000",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"体制内老师\" on any"
-      ],
-      "evidence_text": "30+的brev体制内老师 玩的就是返差 5",
-      "reporters": 0,
-      "published_at": 1784996246715,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "pearlpansy68723",
-      "x_user_id": "2044446395671707648",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"她骚\" on tweet"
-      ],
-      "evidence_text": "比她好看的没她0r骚7t比她骚的没她好看   0",
-      "reporters": 0,
-      "published_at": 1784996246072,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "tarralattaw5",
-      "x_user_id": "2072443546943021056",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "22岁女大 身高168cm 接线下 口嗨的勿扰 喝🍵可以深入哟\n\n~桐🏗️城♦️上💥椚~下方👇👇可联系✈",
-      "reporters": 0,
-      "published_at": 1784996242969,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "danitaseigzus",
-      "x_user_id": "2068574735613546496",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "crypto",
-      "reasons": [
-        "matched keyword rule \"返币\" on display_name"
-      ],
-      "evidence_text": "爽  终于不用看废话了",
-      "reporters": 0,
-      "published_at": 1784996242965,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "terrauiq9",
-      "x_user_id": "2069869931064180736",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "桐🐼城🧘上⛵椚~点击下方 👇可联系✈️",
-      "reporters": 0,
-      "published_at": 1784996212403,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "edmundomidf6ub",
-      "x_user_id": "2071894217924956160",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/zstSS1DYbV",
-      "reporters": 0,
-      "published_at": 1784996203304,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "evonjoncas",
-      "x_user_id": "2071020331746181120",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "crypto",
-      "reasons": [
-        "matched keyword rule \"高返\" on display_name"
-      ],
-      "evidence_text": "这装修  看得我心痒痒",
-      "reporters": 0,
-      "published_at": 1784996169015,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "gillpeter112720",
-      "x_user_id": "2043146420035690496",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"简介\" on display_name"
-      ],
-      "evidence_text": "体制内-q幼师 sao的很",
-      "reporters": 0,
-      "published_at": 1784996167377,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "judithkatt11560",
-      "x_user_id": "2043051855991717888",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "30+的b-qv体制内老师 玩的就是返差 G",
-      "reporters": 0,
-      "published_at": 1784996167302,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "gregory_ba25168",
-      "x_user_id": "2044709900924686336",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"她骚\" on tweet"
-      ],
-      "evidence_text": "比她好看的没她re骚7t比她骚的没她好看  E",
-      "reporters": 0,
-      "published_at": 1784996167302,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "sally_kell47396",
-      "x_user_id": "2043006529838710784",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"太涩了\" on tweet"
-      ],
-      "evidence_text": "她太涩了dl0r 我真顶不住 E F",
-      "reporters": 0,
-      "published_at": 1784996167048,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "eugeniamaj777w",
-      "x_user_id": "2071895411346780160",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/OVH0UGpqPI",
-      "reporters": 0,
-      "published_at": 1784996167044,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "spring89973",
-      "x_user_id": "2043025673275506688",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"太涩了\" on tweet"
-      ],
-      "evidence_text": "她太涩了dlre 我真顶不住",
-      "reporters": 0,
-      "published_at": 1784996167044,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "nicolmadel54742",
-      "x_user_id": "2044497766659784704",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"sao货\" on tweet"
-      ],
-      "evidence_text": "30+的sao货-qal没人比她sao  c C",
-      "reporters": 0,
-      "published_at": 1784996166060,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "mitziepacizclq",
-      "x_user_id": "2071894635614437376",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/S0C01GMu9B",
-      "reporters": 0,
-      "published_at": 1784996104764,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "theoufbq",
-      "x_user_id": "2070513110599806976",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "桐🌈城🧗上💪椚~点击下方 👇可联系✈️",
-      "reporters": 0,
-      "published_at": 1784996104755,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "inellguenczx",
-      "x_user_id": "2071894505184169984",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/Cx5AITiRtC",
-      "reporters": 0,
-      "published_at": 1784996084168,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "abigailjac53480",
-      "x_user_id": "2044762387778031616",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"太涩了\" on tweet"
-      ],
-      "evidence_text": "30+果然太涩了s-qf 我真顶不住  H",
-      "reporters": 0,
-      "published_at": 1784996083994,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "pinkietromro",
-      "x_user_id": "2071895695267868672",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"炮友\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/Osb3AI4fko",
-      "reporters": 0,
-      "published_at": 1784996080562,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "nikiiglesiz6t",
-      "x_user_id": "2071867255462490112",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"线下约\" on any"
-      ],
-      "evidence_text": "已入驻约p平台:👉https://t.co/IycEN2IBvb只在平台上约推特绝大部分女主播都入驻的平台.安全可靠，下载直接打开不用注册，日常更新具体位置平台都有显示.",
-      "reporters": 0,
-      "published_at": 1784996063460,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "loraineschticl",
-      "x_user_id": "2071867206099677184",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"资源\" on display_name"
-      ],
-      "evidence_text": "已入驻约p平台:👉https://t.co/wFgknfHNDr只在平台上约推特绝大部分女主播都入驻的平台.安全可靠，下载直接打开不用注册，日常更新具体位置平台都有显示.",
-      "reporters": 0,
-      "published_at": 1784996063293,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "penneywittumu",
-      "x_user_id": "2071867184884989952",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"资源\" on display_name"
-      ],
-      "evidence_text": "已入驻约p平台:👉https://t.co/KC41dZNaaD只在平台上约推特绝大部分女主播都入驻的平台.安全可靠，下载直接打开不用注册，日常更新具体位置平台都有显示.",
-      "reporters": 0,
-      "published_at": 1784996063288,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "elnageraldefxi",
-      "x_user_id": "2071867190111084544",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"资源\" on display_name"
-      ],
-      "evidence_text": "已入驻约p平台:👉https://t.co/KzapPELgn5只在平台上约推特绝大部分女主播都入驻的平台.安全可靠，下载直接打开不用注册，日常更新具体位置平台都有显示.",
-      "reporters": 0,
-      "published_at": 1784996063104,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "kaitlinverk3h",
-      "x_user_id": "2071867214433591297",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"主页\" on display_name"
-      ],
-      "evidence_text": "已入驻约p平台:👉https://t.co/ZD207shNXO只在平台上约推特绝大部分女主播都入驻的平台.安全可靠，下载直接打开不用注册，日常更新具体位置平台都有显示.",
-      "reporters": 0,
-      "published_at": 1784996062849,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "lanloehrsff",
-      "x_user_id": "2071867231269486592",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "已入驻约p平台:👉https://t.co/c6Ow2lmiGM只在平台上约推特绝大部分女主播都入驻的平台.安全可靠，下载直接打开不用注册，日常更新具体位置平台都有显示.",
-      "reporters": 0,
-      "published_at": 1784996062843,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "lamarbessekgnt",
-      "x_user_id": "2071867226953572353",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"主页\" on display_name"
-      ],
-      "evidence_text": "已入驻约p平台:👉https://t.co/y4qwAFuhD6只在平台上约推特绝大部分女主播都入驻的平台.安全可靠，下载直接打开不用注册，日常更新具体位置平台都有显示.",
-      "reporters": 0,
-      "published_at": 1784996062814,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "lacitenhofly8",
-      "x_user_id": "2071895445501042688",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/1LUv2FyoFa",
-      "reporters": 1,
-      "published_at": 1784996017301,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "ivamcgarrigle",
-      "x_user_id": "2071895090922926080",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/ihhmBsw15k",
-      "reporters": 1,
-      "published_at": 1784996017299,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "theodoraozhj",
-      "x_user_id": "2069719506046402560",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "桐🎹城😗上🤍椚~点击下方 👇可联系✈️",
-      "reporters": 2,
-      "published_at": 1784996004473,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "preciousag2wrt",
-      "x_user_id": "2071895162909863936",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/OxbGfH81Iv",
-      "reporters": 0,
-      "published_at": 1784995978132,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "gloriabrodvc",
-      "x_user_id": "2071895306866774016",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/u2FOOZ1oaR",
-      "reporters": 0,
-      "published_at": 1784995978127,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "sandimcendts",
-      "x_user_id": "2071894459151978496",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/LaJalqQqxH",
-      "reporters": 1,
-      "published_at": 1784995972434,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "odettenoelf0",
-      "x_user_id": "2071895084363325440",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/BYHhvV01wa",
-      "reporters": 0,
-      "published_at": 1784995972378,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "theklaxubu",
-      "x_user_id": "2069806262150115328",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "桐🕯️城🥲上🐝椚~点击下方 👇可联系✈️",
-      "reporters": 0,
-      "published_at": 1784995952419,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "ellyrungcu",
-      "x_user_id": "2071895570982260736",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/NnlKyu6302",
-      "reporters": 0,
-      "published_at": 1784995910586,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "libbieomerljt9",
-      "x_user_id": "2072443944751808512",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "22岁女大 身高168cm 接线下 口嗨的勿扰 喝🍵可以深入哟\n\n~桐🍅城🛑上🍬椚~下方👇👇可联系✈",
-      "reporters": 0,
-      "published_at": 1784995907043,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "tessyzuj",
-      "x_user_id": "2069775873775984641",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "桐🫐城🌹上🙊椚~点击下方 👇可联系✈️",
-      "reporters": 0,
-      "published_at": 1784995899718,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "mohammedmorskx",
-      "x_user_id": "2071894345645473792",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/ITzfOzkfXw",
-      "reporters": 0,
-      "published_at": 1784995899718,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "vannesaasssw",
-      "x_user_id": "2072443876900786176",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "22岁女大 身高168cm 接线下 口嗨的勿扰 喝🍵可以深入哟\n\n~桐🛑城🛍️上💔椚~下方👇👇可联系✈",
-      "reporters": 1,
-      "published_at": 1784995899716,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "terryepae",
-      "x_user_id": "2069957459305799681",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "桐👆城🚄上⛹️椚~点击下方 👇可联系✈️",
-      "reporters": 0,
-      "published_at": 1784995899668,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "ettablackbird",
-      "x_user_id": "2071894158780821504",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/4hjEJumab1",
-      "reporters": 0,
-      "published_at": 1784995899393,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "clararainbolt",
-      "x_user_id": "2071894387488157696",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": "‌⁠",
-      "reporters": 0,
-      "published_at": 1784995895985,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "laritapasskte",
-      "x_user_id": "2072444016600506368",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "22岁女大 身高168cm 接线下 口嗨的勿扰 喝🍵可以深入哟\n\n~桐🏓城🚗上😘椚~下方👇👇可联系✈",
-      "reporters": 0,
-      "published_at": 1784995893502,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "wilheminah7v3",
-      "x_user_id": "2071870894125744128",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"一夜情\" on display_name"
-      ],
-      "evidence_text": "64\n\n94",
-      "reporters": 0,
-      "published_at": 1784995875910,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "deeannamelnik",
-      "x_user_id": "2071870945095266304",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "60\n⋆\n29",
-      "reporters": 0,
-      "published_at": 1784995875908,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "katheyknowry",
-      "x_user_id": "2071870995678588928",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"线下约\" on any"
-      ],
-      "evidence_text": "75\n\n60",
-      "reporters": 0,
-      "published_at": 1784995875907,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "bridgettdixe",
-      "x_user_id": "2071870898202652672",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"炮友\" on display_name"
-      ],
-      "evidence_text": "53\n\n87",
-      "reporters": 0,
-      "published_at": 1784995875906,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "kymstargelcr",
-      "x_user_id": "2071870974031802368",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"固炮\" on display_name"
-      ],
-      "evidence_text": "02\n\n91",
-      "reporters": 0,
-      "published_at": 1784995875905,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "desiraeherrero",
-      "x_user_id": "2071870992461225984",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"固炮\" on display_name"
-      ],
-      "evidence_text": "97\n✧\n06",
-      "reporters": 0,
-      "published_at": 1784995875867,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "vickybagroqoc",
-      "x_user_id": "2071894661745258496",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/STw9HUzQUe",
-      "reporters": 1,
-      "published_at": 1784995864891,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "josiestein4fhc",
-      "x_user_id": "2071894972891299840",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/IUuZyCq25S",
-      "reporters": 0,
-      "published_at": 1784995864887,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "elmersimazjal",
-      "x_user_id": "2068194498471927808",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "crypto",
-      "reasons": [
-        "matched keyword rule \"高返\" on display_name"
-      ],
-      "evidence_text": "牛还能这么玩 离谱了",
-      "reporters": 0,
-      "published_at": 1784995839609,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "georgianneojb",
-      "x_user_id": "2071895398667681792",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/y7b8fRDy99",
-      "reporters": 0,
-      "published_at": 1784995829773,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "tarahghys",
-      "x_user_id": "2069866754847686656",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "桐😺城🚙上📸椚~点击下方 👇可联系✈️",
-      "reporters": 0,
-      "published_at": 1784995829772,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "lisasylvanxlsx",
-      "x_user_id": "2072443949667545088",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "22岁女大 身高168cm 接线下 口嗨的勿扰 喝🍵可以深入哟\n\n~桐📕城🌼上💖椚~下方👇👇可联系✈",
-      "reporters": 1,
-      "published_at": 1784995829642,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "ossiedichiara",
-      "x_user_id": "2071894895153799170",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/0SBKEx6QzC",
-      "reporters": 0,
-      "published_at": 1784995829510,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "ellenafrohewi",
-      "x_user_id": "2072443903962226688",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "22岁女大 身高168cm 接线下 口嗨的勿扰 喝🍵可以深入哟\n\n~桐🎀城⏰上👩‍❤️‍👩椚~下方👇👇可联系✈",
-      "reporters": 0,
-      "published_at": 1784995806368,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "tamranfdg",
-      "x_user_id": "2069797637855780864",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "桐🐸城🖤上🐤椚~点击下方 👇可联系✈️",
-      "reporters": 3,
-      "published_at": 1784995806327,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "michikohalg0s",
-      "x_user_id": "2071864492439527424",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"资源\" on display_name"
-      ],
-      "evidence_text": "已入驻约p平台:👉 https://t.co/fmKB1UIlFM只在平台上约推特绝大部分女主播都入驻的平台，安全可靠.下载直接打开不用注册.日常更新具体位置平台都有显示",
-      "reporters": 0,
-      "published_at": 1784995804466,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "mairahoescxurm",
-      "x_user_id": "2071864538257932288",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"线下约\" on any"
-      ],
-      "evidence_text": "已入驻约p平台:👉 https://t.co/zhjA39bSXg只在平台上约推特绝大部分女主播都入驻的平台，安全可靠.下载直接打开不用注册.日常更新具体位置平台都有显示",
-      "reporters": 0,
-      "published_at": 1784995803401,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "caryroszeladm",
-      "x_user_id": "2071864494188306432",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"主页\" on display_name"
-      ],
-      "evidence_text": "已入驻约p平台:👉 https://t.co/RAJ04EPk2t只在平台上约推特绝大部分女主播都入驻的平台，安全可靠.下载直接打开不用注册.日常更新具体位置平台都有显示",
-      "reporters": 0,
-      "published_at": 1784995803160,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "rosettanicmqha",
-      "x_user_id": "2071864435057258496",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "已入驻约p平台:👉 https://t.co/AsmsYCZM4A只在平台上约推特绝大部分女主播都入驻的平台，安全可靠.下载直接打开不用注册.日常更新具体位置平台都有显示",
-      "reporters": 0,
-      "published_at": 1784995803133,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "netaidiart",
-      "x_user_id": "2071864607984209920",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"资源\" on display_name"
-      ],
-      "evidence_text": "已入驻约p平台:👉 https://t.co/aUIN6JUEXP只在平台上约推特绝大部分女主播都入驻的平台，安全可靠.下载直接打开不用注册.日常更新具体位置平台都有显示",
-      "reporters": 0,
-      "published_at": 1784995802746,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "oraleedone7md",
-      "x_user_id": "2071864622722764800",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "已入驻约p平台:👉 https://t.co/CWocyitDZd只在平台上约推特绝大部分女主播都入驻的平台，安全可靠.下载直接打开不用注册.日常更新具体位置平台都有显示",
-      "reporters": 0,
-      "published_at": 1784995802737,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "thiatpbl",
-      "x_user_id": "2070505889153392642",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "桐🌦️城♥️上🍒椚~点击下方 👇可联系✈️",
-      "reporters": 3,
-      "published_at": 1784995791202,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "alfredahenjzt",
-      "x_user_id": "2071895738401816576",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/KqbgOWJOai",
-      "reporters": 1,
-      "published_at": 1784995783206,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "evitadelleb1",
-      "x_user_id": "2071895127031754752",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/CUqlGBmY9m",
-      "reporters": 0,
-      "published_at": 1784995782795,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "dickcordiezu1d",
-      "x_user_id": "2071895598412763136",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/ywfUJJBhv7",
-      "reporters": 0,
-      "published_at": 1784995781926,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "libradacre62r",
-      "x_user_id": "2072444043876040704",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "22岁女大 身高168cm 接线下 口嗨的勿扰 喝🍵可以深入哟\n\n~桐🗼城🖤上🖤椚~下方👇👇可联系✈",
-      "reporters": 0,
-      "published_at": 1784995764293,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "emanuelgilyff4",
-      "x_user_id": "2071868960723685376",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": "已入驻约p平台:👉https://t.co/CQJdJ0m1oS只在平台上约推特绝大部分女主播都入驻的平台，安全可靠.下载直接打开不用注册.日常更新具体位置平台都有显示",
-      "reporters": 0,
-      "published_at": 1784995762545,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "margrettsa4tij",
-      "x_user_id": "2071868915341533184",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"资源\" on display_name"
-      ],
-      "evidence_text": "已入驻约p平台:👉https://t.co/PgtgOH0WvT只在平台上约推特绝大部分女主播都入驻的平台，安全可靠.下载直接打开不用注册.日常更新具体位置平台都有显示",
-      "reporters": 0,
-      "published_at": 1784995762530,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "saraipuidozpu",
-      "x_user_id": "2071868965605789696",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"资源自取\" on display_name"
-      ],
-      "evidence_text": "已入驻约p平台:👉https://t.co/uQXAD0N5eJ只在平台上约推特绝大部分女主播都入驻的平台，安全可靠.下载直接打开不用注册.日常更新具体位置平台都有显示",
-      "reporters": 0,
-      "published_at": 1784995762110,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "tommieellout",
-      "x_user_id": "2071868862044250112",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"主页\" on display_name"
-      ],
-      "evidence_text": "已入驻约p平台:👉https://t.co/XdAoivGuCE只在平台上约推特绝大部分女主播都入驻的平台，安全可靠.下载直接打开不用注册.日常更新具体位置平台都有显示",
-      "reporters": 0,
-      "published_at": 1784995762096,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "alissatardio",
-      "x_user_id": "2071880120017543168",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"附近好友\" on display_name"
-      ],
-      "evidence_text": "2026-07-25 23:56:43\n\nWhistle\n\nBone,",
-      "reporters": 0,
-      "published_at": 1784995762094,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "lfkmwbernardine",
-      "x_user_id": "2071880204172070912",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "2026-07-25 23:57:18\n\nYacht\n\nProtests",
-      "reporters": 0,
-      "published_at": 1784995762093,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "lnkyc3ga75807",
-      "x_user_id": "2006325966373838848",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "gambling",
-      "reasons": [
-        "matched keyword rule \"开云体育\" on any"
-      ],
-      "evidence_text": "磕炮香港约啪世界杯足球篮球网球台球斯诺克羽毛球乒乓球竞猜体彩初盘预测比分外围盘口波胆滚球买大小角球 2026五大联赛买球平台安全可靠谱足球外围网上线上百家乐WTA公开赛开云体育买球赌球投注下注平台app网址网站软件百胜棋牌每日大赛大作战入口☞\n@_qi8x",
-      "reporters": 0,
-      "published_at": 1784995760676,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "nnatsu0904",
-      "x_user_id": "1495614366648995841",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "gambling",
-      "reasons": [
-        "matched keyword rule \"开云体育\" on any"
-      ],
-      "evidence_text": "真人金花百家乐开云体育Orenca世界杯买球炸金花乐鱼体育欢乐棋牌乐虎体育BYB棋牌火狐体育福利彩票游LM体育万博体育戏爱游戏二人麻将\n点击签名复制链接\n@FateneBH",
-      "reporters": 0,
-      "published_at": 1784995760648,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "charlenegov8tr",
-      "x_user_id": "2071895326919720960",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/HBMbn1ZdYX",
-      "reporters": 1,
-      "published_at": 1784995760147,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "princesstet6",
-      "x_user_id": "2071894096713568256",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/dx0mauxv1E",
-      "reporters": 0,
-      "published_at": 1784995759941,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "calandracadb",
-      "x_user_id": "2071895367172415488",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/8u2OzpS8Tz",
-      "reporters": 0,
-      "published_at": 1784995757443,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "vernettafa3fu8",
-      "x_user_id": "2072442984168067073",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "22岁女大 身高168cm 接线下 口嗨的勿扰 喝🍵可以深入哟\n\n~桐🥊城🏮上🎸椚~下方👇👇可联系✈",
-      "reporters": 1,
-      "published_at": 1784995745722,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "rosaleeterietl",
-      "x_user_id": "2072443496997265409",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "22岁女大 身高168cm 接线下 口嗨的勿扰 喝🍵可以深入哟\n\n~桐💋城❤️‍💟上🥁椚~下方👇👇可联系✈",
-      "reporters": 1,
-      "published_at": 1784995742434,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "johannekuzj0xs",
-      "x_user_id": "2071894080892571648",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/UK9qxsrSYl",
-      "reporters": 2,
-      "published_at": 1784995740282,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "aracelycam9g82",
-      "x_user_id": "2071895538510016512",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/1uCkveNMIg",
-      "reporters": 2,
-      "published_at": 1784995740274,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "drewdunovadj",
-      "x_user_id": "2072443784017682432",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "22岁女大 身高168cm 接线下 口嗨的勿扰 喝🍵可以深入哟\n\n~桐📕城🍓上🎏椚~下方👇👇可联系✈",
-      "reporters": 2,
-      "published_at": 1784995736838,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "lnwlyryywsr7po",
-      "x_user_id": "2071006832500371457",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "gambling",
-      "reasons": [
-        "matched keyword rule \"开云体育\" on any"
-      ],
-      "evidence_text": "受益良多",
-      "reporters": 0,
-      "published_at": 1784995719571,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "susieroberjtq",
-      "x_user_id": "2071894819811590144",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/gIxtRWgunE",
-      "reporters": 0,
-      "published_at": 1784995709704,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "mirnatobiajpd1",
-      "x_user_id": "2071894697459793920",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/gkFeoPbyui",
-      "reporters": 0,
-      "published_at": 1784995709690,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "gudrunarntym",
-      "x_user_id": "2071855554247655424",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"几把\" on display_name"
-      ],
-      "evidence_text": "g\nv\n{",
-      "reporters": 0,
-      "published_at": 1784995681675,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "keriyounkimg",
-      "x_user_id": "2071855489634148352",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "n\nx",
-      "reporters": 0,
-      "published_at": 1784995681673,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "beautynbeast127",
-      "x_user_id": "877303871374147586",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "gambling",
-      "reasons": [
-        "matched keyword rule \"开云体育\" on any"
-      ],
-      "evidence_text": "彩票预测过一沙龙世界杯买球种百家乐腾讯分分彩168飞艇AB视讯真人发牌简赏金船长环球体育单开云体育的二八杠生雷速体育BG捕鱼活九博体育AG亚游乐鱼体育\n点击签名复制链接\n@FateneBH",
-      "reporters": 0,
-      "published_at": 1784995664524,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "fredrickajelome",
-      "x_user_id": "2071864512089640960",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"资源\" on display_name"
-      ],
-      "evidence_text": "已入驻约p平台:👉 https://t.co/iBSsTXMvgU只在平台上约推特绝大部分女主播都入驻的平台，安全可靠.下载直接打开不用注册.日常更新具体位置平台都有显示",
-      "reporters": 0,
-      "published_at": 1784995628925,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "leonorehalrxs",
-      "x_user_id": "2071855592306618368",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "t\nx\n=",
-      "reporters": 1,
-      "published_at": 1784995628924,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "hueybronerqk",
-      "x_user_id": "2071864454971527168",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"线下约\" on any"
-      ],
-      "evidence_text": "已入驻约p平台:👉 https://t.co/n3Q9jGQat3只在平台上约推特绝大部分女主播都入驻的平台，安全可靠.下载直接打开不用注册.日常更新具体位置平台都有显示",
-      "reporters": 0,
-      "published_at": 1784995628916,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "katerineavants",
-      "x_user_id": "2071012101443706880",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "crypto",
-      "reasons": [
-        "matched keyword rule \"visa\" on display_name"
-      ],
-      "evidence_text": "这下又要加班了",
-      "reporters": 0,
-      "published_at": 1784995628897,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "nicolabostgv",
-      "x_user_id": "2071855648904810496",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"免费约\" on display_name"
-      ],
-      "evidence_text": "a\nn\n%",
-      "reporters": 0,
-      "published_at": 1784995627821,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "kraiggordldge",
-      "x_user_id": "2071855597645873152",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "j\nt\n]",
-      "reporters": 0,
-      "published_at": 1784995627789,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "julianshir2t",
-      "x_user_id": "2072444029610885120",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "22岁女大 身高168cm 接线下 口嗨的勿扰 喝🍵可以深入哟\n\n~桐🏗️城💄上🌸椚~下方👇👇可联系✈",
-      "reporters": 1,
-      "published_at": 1784995621676,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "maecamisaoj",
-      "x_user_id": "2071894074542460928",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"炮友\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/TH6CJQpQTF",
-      "reporters": 0,
-      "published_at": 1784995570124,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "florialandres",
-      "x_user_id": "2071895762422677504",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/vjblhRy4z9",
-      "reporters": 1,
-      "published_at": 1784995570121,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "mitsuedecl0d",
-      "x_user_id": "2072442814890217472",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "22岁女大 身高168cm 接线下 口嗨的勿扰 喝🍵可以深入哟\n\n~桐🥊城🥊上🍬椚~下方👇👇可联系✈",
-      "reporters": 0,
-      "published_at": 1784995569532,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "bebeobandodx",
-      "x_user_id": "2072443431046062080",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "22岁女大 身高168cm 接线下 口嗨的勿扰 喝🍵可以深入哟\n\n~桐💌城♦️上🍎椚~下方👇👇可联系✈",
-      "reporters": 1,
-      "published_at": 1784995569521,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "zelmalascano",
-      "x_user_id": "2072443097603051520",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "22岁女大 身高168cm 接线下 口嗨的勿扰 喝🍵可以深入哟\n\n~桐💗城💔上🎸椚~下方👇👇可联系✈",
-      "reporters": 0,
-      "published_at": 1784995569495,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "trinabyodb2jx",
-      "x_user_id": "2071894400356012032",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/0wT7S73qDg",
-      "reporters": 0,
-      "published_at": 1784995556825,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "teresitafealy",
-      "x_user_id": "2071895127673503744",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "小号（私信受限制），要福利🈷私信聊天号@JuanSancez\n我的电报✈️号https://t.co/tN0lgGPSjE",
-      "reporters": 0,
-      "published_at": 1784995556822,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "tandyy6bh",
-      "x_user_id": "2070164705222578176",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "桐🚄城😗上🎉椚~点击下方 👇可联系✈️",
-      "reporters": 2,
-      "published_at": 1784995519329,
       "published_tier": "auto"
     }
   ]
