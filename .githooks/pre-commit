@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+
+if ! command -v gitleaks >/dev/null 2>&1; then
+  echo '警告：未安装 gitleaks，跳过暂存区密钥扫描。' >&2
+  exit 0
+fi
+
+exec gitleaks protect --staged --redact --no-banner

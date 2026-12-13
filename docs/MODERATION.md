@@ -1,9 +1,9 @@
 # Trust tiers, GitHub-gated reporting & admin moderation
 
-Status: **implemented for the Worker/admin surface** on the existing Cloudflare
-stack. The consumer extension is intentionally passive/local-list-only after
-the T5/T6 rollout, so report/confirm/classify write APIs are operated by
-trusted tooling/admin flows rather than exposed in the installed extension.
+**Historical T5/T6 design.** The login, local-only detection and publication
+policies below describe that rollout. For current extension behavior after
+GitHub sign-in, see [SECURITY.md](../SECURITY.md). For publication rules,
+see [GOVERNANCE.md](../GOVERNANCE.md).
 Extends [GOVERNANCE.md](../GOVERNANCE.md) and the Cloudflare architecture.
 The design rationale below is unchanged; see **As-built (T6)**
 at the end for what actually shipped, the acceptance-criteria map, the
@@ -90,7 +90,7 @@ admin queue.
 
 All on the existing Cloudflare stack.
 
-## Current policy
+## Policy at T6
 
 1. **`/v1/classify` = GitHub-authed when `REQUIRE_AUTH=1`** (and rate-limited
    to 20/h per caller). The anonymous read tier — website visitors and

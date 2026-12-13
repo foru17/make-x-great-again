@@ -15,23 +15,28 @@ accepted regardless of code quality.
 
 ## Dev setup
 
+Use Node 22.23.2, pnpm 10 and Python 3 for local checks. Node 22.14.0
+fails the review queue tests when SQLite binds numbered parameters.
+
 ```bash
+pnpm install --frozen-lockfile
+npm --prefix extension ci
+npm --prefix services/edge ci
+pnpm check
+
+# Only for local service and classification
 cp .env.example .env      # LLM_* (your own OpenAI-compatible endpoint)
-pnpm install
-pnpm test                 # node:test
-pnpm typecheck            # tsc strict
-pnpm lint                 # biome
 pnpm serve                # local service
 pnpm classify <file.json> # one-off classify (see fixtures/)
 ```
 
-Stack: TypeScript (strict) + Zod + pnpm + Biome + `node --test`. The
-extension is plain MV3 JS (no build step) on purpose.
+To build the extension separately, run `npm --prefix extension run build`
+(see [extension scripts](extension/package.json)).
 
 ## Pull requests
 
 - Branch `feat/…` `fix/…` `chore/…` `docs/…`; Conventional Commits.
-- `pnpm typecheck && pnpm test && pnpm lint` must pass.
+- `pnpm check` must pass for core, extension, edge and the agent runner.
 - Never commit secrets. `.env` is gitignored; verify with `git status`.
 - Keep the extension strictly **passive** (no scraping, no automation of X,
   no action on the user's account without an explicit user gesture).

@@ -3,9 +3,7 @@
 ## 本次改动
 
 ## 测试验证
-- [ ] `pnpm typecheck`
-- [ ] `pnpm test`
-- [ ] `pnpm lint`
+- [ ] `pnpm check` 通过，已注明跳过的检查及原因
 - [ ] 未提交任何密钥（`git status` 已确认）
 
 ## 风险与回滚
