@@ -29,7 +29,10 @@ We aim to acknowledge within a few days and to coordinate disclosure.
 - The default hide action is local and never uploads browsing data, scanned
   accounts, or action history. The extension downloads public blacklist and
   whitelist artifacts from `x.zuoluo.tv`; optional X mute/block requests go
-  only to X. GitHub Device Flow and the whitelist API are contacted only when
-  the user explicitly starts a self-service whitelist application.
+  only to X. Whitelist applications require an explicit user request.
+- GitHub Device Flow is opt-in. After sign-in, the extension automatically
+  sends public profile signals and visible public text for locally unknown
+  accounts to `/v1/classify` and enables user reports via `/v1/report`.
+  Signing out restores local-only matching.
 
 See [GOVERNANCE.md](./GOVERNANCE.md) for the full data-handling contract.

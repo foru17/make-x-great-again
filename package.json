@@ -9,6 +9,7 @@
     "node": ">=20"
   },
   "scripts": {
+    "check": "bash scripts/check.sh",
     "classify": "tsx src/cli.ts",
     "serve": "tsx src/server.ts",
     "typecheck": "tsc --noEmit",
