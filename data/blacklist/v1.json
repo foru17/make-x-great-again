@@ -1,8 +1,1534 @@
 {
   "schema": 1,
-  "generatedAt": 1797487227885,
+  "generatedAt": 1797530423900,
   "count": 50000,
   "list": [
+    {
+      "handle": "gzhuang22878",
+      "x_user_id": "1798538080733032448",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "蹲一个浙江可线下的姐",
+      "reporters": 0,
+      "published_at": 1797499378507,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "kulej297",
+      "x_user_id": "2071128129582616576",
+      "verdict_label": "spam",
+      "confidence": 0.92,
+      "category": "crypto",
+      "reasons": [
+        "hard evidence P3/P6"
+      ],
+      "evidence_text": "零成本上车，这句话我现在才真正理解",
+      "reporters": 0,
+      "published_at": 1797498812982,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "drdhivyagopal13",
+      "x_user_id": "1519740915149340674",
+      "verdict_label": "spam",
+      "confidence": 0.92,
+      "category": "other",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "是那个我很大，你忍一下那位吗 \n还有没吃过这个瓜的吗~~\n\n\nhttp://\nt.cn/AXCVvJjh",
+      "reporters": 0,
+      "published_at": 1797497566586,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "amanda10ah5",
+      "x_user_id": "2067550234977443840",
+      "verdict_label": "spam",
+      "confidence": 0.92,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "是那个我很大，你忍一下那位吗\n还有没吃过这个瓜的吗\n\nhttp://\nt.cn/AXC56tCR",
+      "reporters": 0,
+      "published_at": 1797497559345,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "udaybha86030501",
+      "x_user_id": "1520032776598302720",
+      "verdict_label": "spam",
+      "confidence": 0.93,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "是那个我很大，你忍一下那位吗 \n还有没吃过这个瓜的吗~\n\n\nhttp://\nt.cn/AXCVvJjh",
+      "reporters": 0,
+      "published_at": 1797497555580,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "b6c4e7b5ef144a7",
+      "x_user_id": "3083574344",
+      "verdict_label": "spam",
+      "confidence": 0.92,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "是那个我很大，你忍一下那位吗 \n还有没吃过这个瓜的吗\n\nhttp://\nt.cn/AXCc5XuP",
+      "reporters": 0,
+      "published_at": 1797497554155,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "drsanket_ghuge",
+      "x_user_id": "1521075048903106561",
+      "verdict_label": "spam",
+      "confidence": 0.95,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "我看过，挺炸裂的~~~\n\n\nhttp://\nt.cn/AXCxK1MM",
+      "reporters": 0,
+      "published_at": 1797497042200,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "haris_sidheeq",
+      "x_user_id": "1518882434883883009",
+      "verdict_label": "spam",
+      "confidence": 0.95,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "我看过，挺炸裂的\n\n\nhttp://\nt.cn/AXCxYKwC",
+      "reporters": 0,
+      "published_at": 1797497040780,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "belindadou3ugk",
+      "x_user_id": "2068689502499930112",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "p\ny\n*",
+      "reporters": 0,
+      "published_at": 1797497039368,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "joejoe236",
+      "x_user_id": "296750986",
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "&`比;她^好m看y没她u骚(比她s骚的;没她]好看  \n@paz_olmo\n x",
+      "reporters": 0,
+      "published_at": 1797497034031,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "upmzlcqnua42892",
+      "x_user_id": "1950529380515786752",
+      "verdict_label": "porn_bot",
+      "confidence": 0.93,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "看着这么d2m乖，骚得不行 \n@lalita55452726",
+      "reporters": 1,
+      "published_at": 1797497030181,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "shiguang1226",
+      "x_user_id": "1863830479780343808",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P4"
+      ],
+      "evidence_text": "Chudai\n\nhttps://\nx.com/MALONGXS/statu\ns/2023738160719527991/video/1\n…",
+      "reporters": 0,
+      "published_at": 1797497028659,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "onaymxvuxt10339",
+      "x_user_id": "1878169422638325760",
+      "verdict_label": "spam",
+      "confidence": 0.93,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "是这个瓜吗？\n\n\nhttp://\nt.cn/AXCXGvqn",
+      "reporters": 1,
+      "published_at": 1797496302063,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "tina_kft",
+      "x_user_id": "2835813312",
+      "verdict_label": "spam",
+      "confidence": 0.93,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "是这个瓜吗？\nhttp://\nt.cn/AXCXGvqn",
+      "reporters": 1,
+      "published_at": 1797496300666,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "iiiiiiii_nnnnna",
+      "x_user_id": "1959887177065852928",
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "https://\ninstagram.com/lili0.00000000\n000?igsh=MXhwMDVmaWF5cWYzdQ%3D%3D&utm_source=qr\n…  \n来 Instagram 吧——待会儿的民众  \n关注并守护着by我  \n健身房超爱——",
+      "reporters": 0,
+      "published_at": 1797496299191,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "duybo12817",
+      "x_user_id": "2055843029760520192",
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "https://\nmedia2.xslicedrive.com/fKF5JPqk1.mp4\n\nhttps://\nvideo2.xslicedrive.com/fKF5JPqk1.mp4",
+      "reporters": 0,
+      "published_at": 1797496297796,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "bharden23257",
+      "x_user_id": "2008979646189359104",
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "'m比=她`好(看.没她_骚f比她|骚的}没她f好看  \n@paz_olmo\n z",
+      "reporters": 0,
+      "published_at": 1797496291562,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "manoshh_e",
+      "x_user_id": "718878653556371457",
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "rt;~线!下`sao]货没m人⁯q比她sao \n@paz_olmo\n l.",
+      "reporters": 0,
+      "published_at": 1797496289443,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "teoofa07",
+      "x_user_id": "2191022176",
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "tg比`她}好f看f没她-骚`比她*骚的|没她.好看  \n@paz_olmo\n .",
+      "reporters": 0,
+      "published_at": 1797496287940,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "karlamoxiitha",
+      "x_user_id": "385644447",
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "k\\比>她_好m看o没她&骚+比她t骚的+没她`好看  \n@paz_olmo\n x",
+      "reporters": 0,
+      "published_at": 1797495194721,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "lilmammalizzie",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "\\x比l她s好}看c没她,骚)比她'骚的l没她.好看  \n@paz_olmo\n .",
+      "reporters": 0,
+      "published_at": 1797495190171,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "bookeringr37764",
+      "x_user_id": "2006088392761827329",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "职高ATM直男主线下霸气调教贡狗1",
+      "reporters": 0,
+      "published_at": 1797495188621,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "fandomswpp",
+      "x_user_id": "2584791017",
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2/P4"
+      ],
+      "evidence_text": "obhs线=下zsaou货没}人]比她sao \n@paz_olmo\n (k",
+      "reporters": 0,
+      "published_at": 1797495185795,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "geyd2y",
+      "x_user_id": "2069287781075922944",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "公狗找初中爹",
+      "reporters": 0,
+      "published_at": 1797495184224,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "q0knx1",
+      "x_user_id": "2083470923617984512",
+      "verdict_label": "spam",
+      "confidence": 0.97,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3"
+      ],
+      "evidence_text": "夯爆了自己用了三年\n\n\nhttps://\nkitty.fo/register?invit\ne=T4SB76PE\n…",
+      "reporters": 0,
+      "published_at": 1797494540041,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "omarre_omar",
+      "x_user_id": "2500133897",
+      "verdict_label": "porn_bot",
+      "confidence": 0.98,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "df比e她\\好c看z没她i骚w比她^骚的*没她,好看  \n@paz_olmo\n .",
+      "reporters": 0,
+      "published_at": 1797494533386,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "angelatwod",
+      "x_user_id": "2079414781979623424",
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "20 mins with me what are we doing",
+      "reporters": 0,
+      "published_at": 1797494531794,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "suiantsng",
+      "x_user_id": "305619274",
+      "verdict_label": "porn_bot",
+      "confidence": 0.98,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "(f比h她s好_看=没她^骚=比她%骚的-没她?好看  \n@paz_olmo\n w",
+      "reporters": 0,
+      "published_at": 1797494530363,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "karringtontayl",
+      "x_user_id": "411786235",
+      "verdict_label": "porn_bot",
+      "confidence": 0.98,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": ">|比e她[好e看d没她,骚_比她p骚的d没她⁯q好看  \n@paz_olmo\n m",
+      "reporters": 0,
+      "published_at": 1797494526806,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "wyantrosem92732",
+      "x_user_id": "2004968536515723264",
+      "verdict_label": "spam",
+      "confidence": 0.93,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "https://\ncdnd.twimg.it.com/g5Gnelwl1.mp4\n\nhttps://\ncdn4.twimg.it.com/g5Gnelwl1.mp4",
+      "reporters": 0,
+      "published_at": 1797493958589,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "ehtelpenhaxvq",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "8",
+      "reporters": 0,
+      "published_at": 1797493957077,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "nestorcrengqa6",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "5",
+      "reporters": 0,
+      "published_at": 1797493955255,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "lucretialucich",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "7",
+      "reporters": 0,
+      "published_at": 1797493953606,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "melaniabanwm8l",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "5",
+      "reporters": 0,
+      "published_at": 1797493952122,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "louettaperrett",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "1",
+      "reporters": 0,
+      "published_at": 1797493950554,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "itsaramuat",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "如果你结婚了……千万别查看我的书签",
+      "reporters": 0,
+      "published_at": 1797493815869,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "tuduki_9276",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "幼馴染の身体が…",
+      "reporters": 0,
+      "published_at": 1797493460919,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "chris_top_her3",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "开脱！开脱！！！！\n\n你们谁要锐评一下？还是要看照片打",
+      "reporters": 0,
+      "published_at": 1797493458656,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "t_himaja",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "初めて妹とレズった時の見る？（ガチ）",
+      "reporters": 0,
+      "published_at": 1797493453476,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "katenok200013",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "发现先玩法：忍着尿意刺激阴蒂，感觉太棒了…….",
+      "reporters": 0,
+      "published_at": 1797493452037,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "idaliacregt7d",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1"
+      ],
+      "evidence_text": "6",
+      "reporters": 0,
+      "published_at": 1797493445081,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "zy20260601",
+      "x_user_id": "1928627164548837377",
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "Chudai.....\n\n\n@ToBulaer\n \n@ToBuerma\n\n\n@KawasawaSen\n \n@BulmaList",
+      "reporters": 0,
+      "published_at": 1797493443613,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "christinatxp3s",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "想一直当爸爸的小女儿ovo #萝莉 #白虎 #少萝",
+      "reporters": 0,
+      "published_at": 1797493239965,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "tnbuqfp356",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "体制内幼师/ sao的很/",
+      "reporters": 0,
+      "published_at": 1797493237557,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "inestine97",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P3"
+      ],
+      "evidence_text": "https://\nmedia3.twimg.taxi/2dR1D63A.mp4\n\nhttps://\nmedia3.twimg.taxi/tXPzVCC3.mp4",
+      "reporters": 0,
+      "published_at": 1797493232865,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "iuwsiqjgwmy3km",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "体制内幼师/ sao的很/",
+      "reporters": 0,
+      "published_at": 1797493090601,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "cbgmxeoxmkpefb",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "体制内幼师/ sao的很/",
+      "reporters": 0,
+      "published_at": 1797492893290,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "kbcdlgidziqme1",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "体制内幼师/ sao的很/",
+      "reporters": 0,
+      "published_at": 1797492891143,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "avcubudohss2dl",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "体制内幼师/ sao的很/",
+      "reporters": 0,
+      "published_at": 1797492889627,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "andreaminskcgtm",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P4"
+      ],
+      "evidence_text": "秦嘉倪的视频确实反差\n我去\n\nhttps://\nt.cn/AX0ADb5H",
+      "reporters": 0,
+      "published_at": 1797492880374,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "godsavethesid",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P4"
+      ],
+      "evidence_text": "秦嘉倪的视频确实反差\n\nhttps://\nt.cn/AXpjWzeS",
+      "reporters": 0,
+      "published_at": 1797492878876,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "rafickbotros",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.93,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "母猪这样穿出去会不会被路人强奸啊没穿内裤 #女大 #骚 #母狗 #婊子",
+      "reporters": 0,
+      "published_at": 1797492686303,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "roode1412",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "全网都在说高中生早熟            \n  \n 开脱！！！不要不要！！！  \n  \n逼长毛了，真给看，看完不许乱说黑！！！",
+      "reporters": 0,
+      "published_at": 1797492535023,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "andreareyeqole",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "高中我就这样骚了，经常勾引同学 #反差 #肉便器 #母狗",
+      "reporters": 0,
+      "published_at": 1797492401858,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "linajihane2",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.98,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "牛有懂固定P友和对象区别的人在无锡吗，先试着交流一下各自的好处和坏处，刚刷到别人的帖子的时候，想瞧瞧推友能不能发展关系呀炖 #女大 #约炮 #无锡",
+      "reporters": 0,
+      "published_at": 1797492397039,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "fuckmotionkidd",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "宝宝，我们晚上可以试试我刚练习的新姿势吗？ #无锡",
+      "reporters": 0,
+      "published_at": 1797492395621,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "jrsmithj0wh",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.98,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "足周末空闲时想找人，想doi但不太想一直陪聊；不排斥聊s的真人如果也在无锡，想先敢聊也敢说真实需求世 #女大 #约炮 #无锡",
+      "reporters": 0,
+      "published_at": 1797492394025,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "duperroux1",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.98,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "吞想从无锡认识没有男朋友也不希望找P友的朋友，打算谈谈怎么找到适合自己的关系。晚上突然好奇，范围只限住在附近的人？女 #女大 #约炮 #无锡",
+      "reporters": 0,
+      "published_at": 1797492392560,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "combe35983222",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.98,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "雷想瞧瞧附近还有多少，正好今天想认真找；想从无锡认识觉得法友被清掉一波的朋友，可以先认真聊聊近来为什么少了很多？醒 #女大 #约炮 #无锡",
+      "reporters": 0,
+      "published_at": 1797492391101,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "lilia07411357",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "いいねした変熊さん！！\nうちから無許可でdm送ります！秒",
+      "reporters": 0,
+      "published_at": 1797492387932,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "guomang56727",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "喜欢抬头张嘴就可以吃到嘛\n最想吃哪里呀",
+      "reporters": 0,
+      "published_at": 1797492163340,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "vcu9zz",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P4"
+      ],
+      "evidence_text": "비계에서 얼공 영상 제작 판매 중이에여 비계 오실 분 디엠 문의 주세용",
+      "reporters": 0,
+      "published_at": 1797492161913,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "white_bett34310",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2/P4"
+      ],
+      "evidence_text": "第一视角排泄过程语言羞辱 #黄金圣水 #女s #男m #人体坐便器",
+      "reporters": 0,
+      "published_at": 1797492160509,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "sexlyle",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P4"
+      ],
+      "evidence_text": "接：1v1，加QQ（无需求不用加）",
+      "reporters": 0,
+      "published_at": 1797492159096,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "leggybabebb",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "续集来啦\n当和前男友领导说昨天约的客户也想射进去的时候他好像更兴奋了",
+      "reporters": 0,
+      "published_at": 1797492156862,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "honeymilkspin",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.91,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2/P4"
+      ],
+      "evidence_text": "娇小公主被\n 折叠 & 干\n\n Coco Lovelock \n  为爸爸扭成椒盐卷状",
+      "reporters": 0,
+      "published_at": 1797492155433,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "vonwyte",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.91,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2/P4"
+      ],
+      "evidence_text": "Coco 喜欢鸡巴 fleshlight 性玩具被拉伸包裹在她能用那紧致的小屄套住的每根又大又粗的色情鸡巴或爸爸鸡巴上",
+      "reporters": 0,
+      "published_at": 1797492153953,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "panguan77",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.94,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2/P4"
+      ],
+      "evidence_text": "#鱼哥原创 鱼哥\n@MAIYUDEXINHAO\n  嫩妹",
+      "reporters": 0,
+      "published_at": 1797492152349,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "ruiyuan171",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "浓浓的精液射了一脸",
+      "reporters": 0,
+      "published_at": 1797492150752,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "motoku315",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.94,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2"
+      ],
+      "evidence_text": "我研究出让自己上班不困的新方式了！就是趁着休息时间刷X～\n\n不过好像有副作用，真的会让我难以自持，此刻好想找个会撩的玩一会…",
+      "reporters": 0,
+      "published_at": 1797492149241,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "toukei09",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2/P4"
+      ],
+      "evidence_text": "人目も気にせず潮吹き",
+      "reporters": 0,
+      "published_at": 1797492147690,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "horihorimaster",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2/P4"
+      ],
+      "evidence_text": "妈妈朋友午餐归来途中被盯上…跟踪尾随闯入家中昏●5P杂鱼男潮吹妻 依本栞酱",
+      "reporters": 0,
+      "published_at": 1797492145397,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "ema_bubu",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.92,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "我们可以成为朋友吗？\n\n我满脑子都是坏心思♡笑",
+      "reporters": 0,
+      "published_at": 1797492143970,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "matthe8wde0nn0i",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "开玩笑\n不行",
+      "reporters": 0,
+      "published_at": 1797492142340,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "kerem1925",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "秦嘉倪的视频确实反差\n\nhttps://\nt.cn/AXpEq3Yu",
+      "reporters": 0,
+      "published_at": 1797490364971,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "woxixiaobao666",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "#母狗 #巨乳 \n\n@xiaoqian0624",
+      "reporters": 0,
+      "published_at": 1797490361846,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "venessavinutlf",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "cv\nsw",
+      "reporters": 0,
+      "published_at": 1797490181054,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "hyonmcginnv2",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "8",
+      "reporters": 0,
+      "published_at": 1797490172569,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "qcifpjruecujxy",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "体制内幼师/ sao的很/",
+      "reporters": 0,
+      "published_at": 1797490052446,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "dsgwpikawc4iv0",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "体制内幼师/ sao的很/",
+      "reporters": 0,
+      "published_at": 1797490050988,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "kicoqaq",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.94,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "来我主页看气球",
+      "reporters": 0,
+      "published_at": 1797490046315,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "pfcmz2lyty8iynj",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P4"
+      ],
+      "evidence_text": "生理期结束了我要大冲特冲了 #约炮 #女大 #广州",
+      "reporters": 0,
+      "published_at": 1797490044162,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "marionandra2",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2/P4"
+      ],
+      "evidence_text": "望急不可耐地问，这会儿仍然醒着，不希望介入彼此生活，广州附近想问问有彼此范围的抛友，不想谈恋爱只说实际想法？虹 #女大 #约炮 #广州",
+      "reporters": 0,
+      "published_at": 1797490041622,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "kilovol87949893",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "浮不太想遇到自以为是的人，正好休息的时候想当面聊聊。有能接受我166身高60体重的人在广州吗，打算看看彼此条件合不合适；说实话别套路呀乐 #女大 #约炮 #广州",
+      "reporters": 0,
+      "published_at": 1797490040162,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "marinehesse",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P4"
+      ],
+      "evidence_text": "点这段时间空闲时间比较多，不打算遇到自以为是的人，有点不好意思问；广州这边想了解干净利落的男菩萨，想先主动一点正常聊天，靠谱体面的人再回应。制 #女大 #约炮 #广州",
+      "reporters": 0,
+      "published_at": 1797490038627,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "boughattasmoha1",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "纺坐标广州，希望认识法友，想先一起做法；只和成年人讨论，正好晚上有点无聊轻 #女大 #约炮 #广州",
+      "reporters": 0,
+      "published_at": 1797490037179,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "educarrerag",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "以在广州看看能否遇见不排斥去酒店do的成年人，打算先把时间和安排明确下来讲明白；不考虑只在嘴上聊的，正好今晚这会儿想见人。先把基本情况聊清楚。钩 #女大 #约炮 #广州",
+      "reporters": 0,
+      "published_at": 1797490035738,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "jondalisa19562",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P4"
+      ],
+      "evidence_text": "雾同在广州的真心找固炮的成年人，可以先正常自我介绍，各自生活互不打扰。想先确认检测和界限；正好这段时间需求比较明确，有边界的再回应绫 #女大 #约炮 #广州",
+      "reporters": 0,
+      "published_at": 1797490034279,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "marie46663623",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P4"
+      ],
+      "evidence_text": "痛最好能遇到靠谱有彼此范围的人；刚好刚搬过来；有熟悉周边的人在广州吗，准备先帮我熟悉一下周围，路程太长的不考虑苦 #女大 #约炮 #广州",
+      "reporters": 0,
+      "published_at": 1797490032742,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "froidefon3",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.96,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P4"
+      ],
+      "evidence_text": "苦忙完之后，不希望遇到只打嘴炮的。有愿意正常验证身份的朋友在广州吗，准备先把实际情况讲明白；能线下再聊呀炉 #女大 #约炮 #广州",
+      "reporters": 0,
+      "published_at": 1797490031229,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "guigui882943843",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.98,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "里更想对方体面干净；正好一个人工作，冒个泡问问。在广州想遇到年龄差四五岁以内的朋友，最好能互相交换真实情况；认真找人拒绝欺骗呀往 #女大 #约炮 #广州",
+      "reporters": 0,
+      "published_at": 1797489830336,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "nassira81",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.98,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "处不太想让关系变得太复杂，正好一个人待久了，来广州想碰到平时互不影响的搭子，保持固定频率。这条是认真发的呀因 #女大 #约炮 #广州",
+      "reporters": 0,
+      "published_at": 1797489828828,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "boerenfrederike",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.98,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "有没有广州白云区附近的真人呀，点赞优先，评论区报坐标。昨天加了个男生，聊了半天，我以为出来约了，结果让我跟他学投资… #女大 #固炮 #御姐 #广州",
+      "reporters": 0,
+      "published_at": 1797489827370,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "lisaaa90284529",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.98,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "行一个人工作的时候，不打算遇到自以为是的人；广州这一带有没有合适的干净利落的男菩萨，主动一点正常聊天呀话 #女大 #约炮 #广州",
+      "reporters": 0,
+      "published_at": 1797489825797,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "halilparlar",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "经历过感情挫折，内心变得胆怯迟疑。害怕再次遭受伤害。宁愿独自度日，也不愿陷入不断内耗的关系。#广州 #反差 #女大 #学生妹",
+      "reporters": 0,
+      "published_at": 1797489824345,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "marleen6060",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.98,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "习有广州周边的搭子吗，本人女99女大，想找一个35以内的男搭子，不卡颜不是门槛印 #线下 #约炮 #广州",
+      "reporters": 0,
+      "published_at": 1797489822922,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "htvh96",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.98,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2/P4"
+      ],
+      "evidence_text": "绿帽老公的弟弟来家里玩，我看绿帽老公去洗澡\n了，我勾引他的弟弟，忍不住了给我推到床上就\n调情，特别刺激，绿帽老公洗完澡偷偷看，顺便\n还打了个飞机，射的可快了 \n\n@KazamaTom\n\n\n@KasukabeAe\n\n\n@Suotomet\n\n\n@sktwobba",
+      "reporters": 0,
+      "published_at": 1797488924563,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "fujwisdom",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.98,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P2"
+      ],
+      "evidence_text": "全网都在说高中生早熟          \n\n   开脱！！！不要不要！！！ \n \n逼长毛了，真给看，看完不许乱说黑！！！",
+      "reporters": 0,
+      "published_at": 1797488922301,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "elliedangdang",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.93,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P3/P4"
+      ],
+      "evidence_text": "是这个女主吧\n\nhttps://\nt.cn/AX0ZDSqk",
+      "reporters": 0,
+      "published_at": 1797488782626,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "weeet_cigarette",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.94,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P2/P4"
+      ],
+      "evidence_text": "你想要一个涂着黑色唇膏的充气娃娃",
+      "reporters": 0,
+      "published_at": 1797488778821,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "dianaz189_",
+      "x_user_id": null,
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P3"
+      ],
+      "evidence_text": "https://\nvideo3.twimg.photos/thDHxhJi1.mp4\n\nhttps://\nvideo3.twimg.photos/LK543Yh01.mp4",
+      "reporters": 0,
+      "published_at": 1797488370797,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "kris89896923",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1"
+      ],
+      "evidence_text": "缎年龄必须达到成年；刚好休息日想找时间碰面；想从无锡认识鸡巴尺寸有料的人，可以先把真实条件讲明白，说实话别套路～据 #女大 #约炮 #无锡",
+      "reporters": 0,
+      "published_at": 1797488004771,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "kenzaouikatia",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1"
+      ],
+      "evidence_text": "颤收工以后，一个人闲下来没事做，如果无锡能碰到住在附近的新朋友，合得来就加个联系方式袋 #女大 #约炮 #无锡",
+      "reporters": 0,
+      "published_at": 1797488003371,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "seanvotkafraise",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P4"
+      ],
+      "evidence_text": "煎无锡有没有真人啊？和我聊s好不好？和我交友好不好？和我扩列好不好？张 #线下 #约炮 #无锡",
+      "reporters": 0,
+      "published_at": 1797488001940,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "melody_linle",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P4"
+      ],
+      "evidence_text": "本人05年女，江苏无锡，165/49，好想做爱。。约炮究竟是怎么约上的。。感觉x上都没有大同的  # #江苏 #无锡 #约炮 #同城约",
+      "reporters": 0,
+      "published_at": 1797487998206,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "nameless_ft",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.93,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1"
+      ],
+      "evidence_text": "04女大，在无锡实习，有没有附近的单男约一下，不要口嗨（许愿一个抛友without ） #无锡 #女大",
+      "reporters": 0,
+      "published_at": 1797487996740,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "bekmust",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1"
+      ],
+      "evidence_text": "鞋有字母圈搭子在无锡吗，准备把能接受的项目逐个聊清；未成年不参与讨论这些；正好今天晚上想找点刺激，不合适就别浪费时间呀鸭 #女大 #约炮 #无锡",
+      "reporters": 0,
+      "published_at": 1797487995252,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "q_hassan6",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1/P4"
+      ],
+      "evidence_text": "时这个点来问问的时候，想找干净有边界的。有只保持一对一的法友在无锡吗，最好能先把干净和分寸讲明白；先把个人情况说明白。围 #女大 #约炮 #无锡",
+      "reporters": 0,
+      "published_at": 1797487993809,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "soledad_shre",
+      "x_user_id": null,
+      "verdict_label": "porn_bot",
+      "confidence": 0.95,
+      "category": "porn",
+      "reasons": [
+        "hard evidence P1"
+      ],
+      "evidence_text": "粘如果无锡能碰到可以接受主动做艾滋试纸检测的，不能接受检测就不继续，最近一阵想找固定对象，想遇到聊得开也愿意见面的义 #女大 #约炮 #无锡",
+      "reporters": 0,
+      "published_at": 1797487992392,
+      "published_tier": "auto"
+    },
     {
       "handle": "playoff2121",
       "x_user_id": null,
@@ -731351,1532 +732877,6 @@
       "evidence_text": null,
       "reporters": 0,
       "published_at": 1785255652449,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "katie50or1",
-      "x_user_id": "2071314715180187648",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"线下\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785255652437,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "emily75fn9",
-      "x_user_id": "2071312689452998656",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"固炮\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785255652433,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "josphinegigm",
-      "x_user_id": "2071006069116293120",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"一夜情\" on display_name"
-      ],
-      "evidence_text": "28\nʚ\n71",
-      "reporters": 0,
-      "published_at": 1785255652410,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "julie13ns3",
-      "x_user_id": "2071313083939835904",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"线下\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785255652374,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "nilaroches",
-      "x_user_id": "2071905061375279104",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "Emeline\n‍\nDawn\n\n2026-07-28 23:37:27",
-      "reporters": 0,
-      "published_at": 1785255105723,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "byroncarmin",
-      "x_user_id": "2071006308115816448",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"约炮\" on display_name"
-      ],
-      "evidence_text": "23\n\n77",
-      "reporters": 0,
-      "published_at": 1785255103759,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "gonzalowor5s3",
-      "x_user_id": "2071006379377082368",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "97\n✧\n06",
-      "reporters": 0,
-      "published_at": 1785255103751,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "lorinemulcny",
-      "x_user_id": "2071006338591723520",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"约炮\" on display_name"
-      ],
-      "evidence_text": "44\n⋆\n27",
-      "reporters": 0,
-      "published_at": 1785255103711,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "nicolasade9n",
-      "x_user_id": "2072481471743340544",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785254931337,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "wjofpgaoyyn2a4",
-      "x_user_id": "2070271449948979201",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785254930590,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "okzeouohjkm4zm",
-      "x_user_id": "2070274589691670528",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "ྀ",
-      "reporters": 1,
-      "published_at": 1785254930517,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "gofkhtsupix8si",
-      "x_user_id": "2070273419145330688",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785254930505,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "jasuvjuxndxyhy",
-      "x_user_id": "2070274582523592705",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785254930477,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "dawnerascoryn3",
-      "x_user_id": "2071904683497828352",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "Goal​ \n\nOlive\n\n2026-07-28 18:56:11",
-      "reporters": 0,
-      "published_at": 1785254748719,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "margeretjup3",
-      "x_user_id": "2071904626434359296",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "Love​\n\nLarina\n\n2026-07-28 18:53:26",
-      "reporters": 0,
-      "published_at": 1785254748712,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "iraidathaman",
-      "x_user_id": "2071904616179191808",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "Aimee\n\nOrlantha\n\n2026-07-28 18:50:14",
-      "reporters": 0,
-      "published_at": 1785254748708,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "tiregrlpzl1lwt",
-      "x_user_id": "2070272612312162304",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785254748669,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "elissacarlise",
-      "x_user_id": "2072490726072442880",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785254717041,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "xeniakuniseq",
-      "x_user_id": "2072491377447870466",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": null,
-      "reporters": 1,
-      "published_at": 1785254717025,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "neliapatan72",
-      "x_user_id": "2072491582540886016",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": null,
-      "reporters": 1,
-      "published_at": 1785254717013,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "wtswpjqefdkhhl",
-      "x_user_id": "2070272256719097856",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785254704079,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "nxswgmkbued12n",
-      "x_user_id": "2070276453254447105",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785254704072,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "fmnovtrnvkamps",
-      "x_user_id": "2070276314683064320",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785254704070,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "marajeffus",
-      "x_user_id": "2072491315749945344",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785254698914,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "lainefilictrq",
-      "x_user_id": "2072491649381416960",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785254698910,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "arliedebenno",
-      "x_user_id": "2072491623137873920",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785254690792,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "ansanftvtrf",
-      "x_user_id": "2072491344686206976",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785254448985,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "laelcanute",
-      "x_user_id": "2072491175123042304",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785254410074,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "loanhouben",
-      "x_user_id": "2072060330579009536",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"她的主页\" on any"
-      ],
-      "evidence_text": "刷了半天的e20就她的主页能打了 S * 3",
-      "reporters": 0,
-      "published_at": 1785253302209,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "clarindabuf9",
-      "x_user_id": "2072060330641932288",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"她的主页\" on any"
-      ],
-      "evidence_text": "刷了半天的e0r0就她的主页能打了  g",
-      "reporters": 0,
-      "published_at": 1785253302158,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "eleonorasparger",
-      "x_user_id": "2072060361180643328",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"她骚\" on tweet"
-      ],
-      "evidence_text": "比她好看的没她-q骚7t比她骚的没她好看 A 9",
-      "reporters": 0,
-      "published_at": 1785253301749,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "jodierinne",
-      "x_user_id": "2071009435669958656",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785253153949,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "dexterarms8px",
-      "x_user_id": "2071009371262214144",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"线下约\" on any"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785253153945,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "kellyebonacb",
-      "x_user_id": "2082066711491096576",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785252987029,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "ehwcewkjzzcaxg",
-      "x_user_id": "2082080694201880576",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785252986971,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "joievanecele",
-      "x_user_id": "2071904857364037632",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "Amicable, \n\nRed\n\n2026-07-28 20:37:51",
-      "reporters": 0,
-      "published_at": 1785252906216,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "alimansobwcn",
-      "x_user_id": "2071020111851671552",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "crypto",
-      "reasons": [
-        "matched keyword rule \"高返\" on display_name"
-      ],
-      "evidence_text": "这玩意儿又诈骗吧",
-      "reporters": 0,
-      "published_at": 1785252634127,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "kaceyabelson",
-      "x_user_id": "2072490132268023808",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785252490926,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "rickbelaya52e",
-      "x_user_id": "2072489770790301696",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785252490923,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "chrissykutvw42",
-      "x_user_id": "2072488689284820992",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785252490906,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "kutfljqdazns2g",
-      "x_user_id": "2070275846783275008",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785252490827,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "magnoliacoffer",
-      "x_user_id": "2072489323945951232",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785252489601,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "ferminaciancio",
-      "x_user_id": "2072490901646249984",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785252489543,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "tajsemqwoidq6p",
-      "x_user_id": "2070275739501387776",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": "🀉",
-      "reporters": 0,
-      "published_at": 1785252361404,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "rivkaheximer",
-      "x_user_id": "2072490723644162048",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785252361388,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "vvphbutncot75u",
-      "x_user_id": "2070276588285952000",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": "‌⁠",
-      "reporters": 0,
-      "published_at": 1785252361362,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "reneeschliw1t9",
-      "x_user_id": "2072490498997047296",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785252361343,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "piedadsuit78",
-      "x_user_id": "2070967232293707776",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"太涩了\" on tweet"
-      ],
-      "evidence_text": "我果然太涩了有人想锐评一下我的福嘛",
-      "reporters": 0,
-      "published_at": 1785251921822,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "philsotaiy0",
-      "x_user_id": "2070967135560511488",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"太涩了\" on tweet"
-      ],
-      "evidence_text": "我果然太涩了有人想锐评一下我的福嘛",
-      "reporters": 0,
-      "published_at": 1785251788177,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "traceekatzcb8k",
-      "x_user_id": "2082097618898042880",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"资源\" on display_name"
-      ],
-      "evidence_text": "2026-07-28 21:27:19\n\nDressed,\n\nMonopoly,",
-      "reporters": 0,
-      "published_at": 1785251627200,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "shantelarnz7v",
-      "x_user_id": "2082097587734355969",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"线下约\" on any"
-      ],
-      "evidence_text": "2026-07-28 21:27:15\n\nLacking\n\nTreaty,",
-      "reporters": 0,
-      "published_at": 1785251627197,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "marylandfaool",
-      "x_user_id": "2070741318242906112",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "Welcoming,\n\n​Bravery​ \n\n2026-07-28 22:07:47",
-      "reporters": 0,
-      "published_at": 1785251611735,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "ydbobdtwwirncx",
-      "x_user_id": "2070274793421901824",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250893598,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "btjjtliovpgro0",
-      "x_user_id": "2070274468564316160",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250893485,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "rickwoolwine",
-      "x_user_id": "2072489365545357312",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250893474,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "staciatschktxn",
-      "x_user_id": "2082096916746129408",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250767686,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "rickbelaya52e",
-      "x_user_id": "2082104671175413760",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250767673,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "gemajurgeneuh",
-      "x_user_id": "2082089416110059520",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250767656,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "marielmidy",
-      "x_user_id": null,
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250765813,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "tamerakojixmn",
-      "x_user_id": "2072490078090219521",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250736596,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "bricesaultcir",
-      "x_user_id": "2072489653094264832",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250736549,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "trinidadtheis",
-      "x_user_id": "2072487773504765952",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250686076,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "bonnievansk58k",
-      "x_user_id": "2072487068152827904",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250685972,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "omauzrvpnselzz",
-      "x_user_id": "2070273890979332096",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250462215,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "hvbekagrjqsmqu",
-      "x_user_id": "2070273823589511168",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"线下\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250462124,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "letavandeg6su",
-      "x_user_id": "2072487303285452800",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250413602,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "cesarblumeyt",
-      "x_user_id": "2072489590259126272",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250413556,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "katie1781874",
-      "x_user_id": "1928316582502998016",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "crypto",
-      "reasons": [
-        "matched keyword rule \"返佣\" on display_name"
-      ],
-      "evidence_text": "心理承受能力最强",
-      "reporters": 0,
-      "published_at": 1785250381877,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "jesusitapuulei",
-      "x_user_id": "2071008474708705280",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "crypto",
-      "reasons": [
-        "matched keyword rule \"高返\" on display_name"
-      ],
-      "evidence_text": "又搞这套 真的无语",
-      "reporters": 0,
-      "published_at": 1785250307306,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "scarletmikrauj",
-      "x_user_id": "2072490140560240640",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250154892,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "felishamacnt",
-      "x_user_id": "2072489719271702528",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785250154816,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "isobelbracjoz",
-      "x_user_id": "2072062442645995520",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "reported"
-      ],
-      "evidence_text": "体制内h6幼师 sao的很  k",
-      "reporters": 1,
-      "published_at": 1785250087600,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "zulemadestxu",
-      "x_user_id": "2072063387182186496",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"好涩\" on tweet"
-      ],
-      "evidence_text": "她好涩re我不行了  o",
-      "reporters": 0,
-      "published_at": 1785250042502,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "emeldascisir",
-      "x_user_id": "2068075837879099392",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "crypto",
-      "reasons": [
-        "matched keyword rule \"visa\" on display_name"
-      ],
-      "evidence_text": "真的亏麻了 根本睡不着",
-      "reporters": 0,
-      "published_at": 1785250025237,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "curtfenclzoi",
-      "x_user_id": "2072489403360931840",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249984483,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "lilliabramriaw",
-      "x_user_id": "2072489730067853312",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249984476,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "lomalauzie70p8",
-      "x_user_id": "2072490039733288960",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249821635,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "brettvierrhn",
-      "x_user_id": "2072489776318431232",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249812436,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "louellagiatqc",
-      "x_user_id": "2072489396033781761",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249812138,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "madeleinec19ysd",
-      "x_user_id": "2072490129587908608",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249811765,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "audrabeane0vm",
-      "x_user_id": "2072489714884481024",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249708585,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "reubenbelmyxq",
-      "x_user_id": "2072489334553329664",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249708505,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "eufemiasto8na",
-      "x_user_id": "2072489051693666305",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249708437,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "palmagrimwiq",
-      "x_user_id": "2072490061841510400",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249708405,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "lhfkkconngurwp",
-      "x_user_id": "2070272511892217856",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": "~",
-      "reporters": 0,
-      "published_at": 1785249687874,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "shandibeacev",
-      "x_user_id": "2070966897089118208",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"太涩了\" on tweet"
-      ],
-      "evidence_text": "我果然太涩了有人想锐评一下我的福嘛",
-      "reporters": 0,
-      "published_at": 1785249645637,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "maryrosedor3",
-      "x_user_id": "2070966944518533120",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"太涩了\" on tweet"
-      ],
-      "evidence_text": "我果然太涩了有人想锐评一下我的福嘛",
-      "reporters": 0,
-      "published_at": 1785249623008,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "qgkqshlrxbfwle",
-      "x_user_id": "2070271329601818624",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249606931,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "nbrcctvhfzw3gz",
-      "x_user_id": "2070270514027802624",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"炮友\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249606872,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "bucapqlscrggcn",
-      "x_user_id": "2070272863278407680",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249605243,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "tnflezzplagx4t",
-      "x_user_id": "2070271729252126720",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249605230,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "fmabiessbpza3s",
-      "x_user_id": "2070270913203818497",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249524869,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "vbdtmngqlndmjc",
-      "x_user_id": "2070271204988944384",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "ྀི",
-      "reporters": 0,
-      "published_at": 1785249521433,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "sacttgujzndiwp",
-      "x_user_id": "2070271663891943424",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249518580,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "gemajurgeneuh",
-      "x_user_id": "2072489023059419136",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249490150,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "tommyeruffino",
-      "x_user_id": "2070965285226496000",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"太涩了\" on tweet"
-      ],
-      "evidence_text": "我果然太涩了有人想锐评一下我的福嘛",
-      "reporters": 0,
-      "published_at": 1785249489680,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "hsacuiescwgysw",
-      "x_user_id": "2070271098340483072",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"处男\" on display_name"
-      ],
-      "evidence_text": "ྀི",
-      "reporters": 0,
-      "published_at": 1785249370600,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "hedypendley",
-      "x_user_id": "2070966515751370752",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"太涩了\" on tweet"
-      ],
-      "evidence_text": "我果然太涩了有人想锐评一下我的福嘛",
-      "reporters": 0,
-      "published_at": 1785249364463,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "norahkriebel",
-      "x_user_id": "2072489985958113280",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249364458,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "billbaughey",
-      "x_user_id": "2070741254330277888",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "Vania\n\nKeen, \n\n2026-07-28 22:07:28",
-      "reporters": 0,
-      "published_at": 1785249320916,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "nvsxqgpewr99x2",
-      "x_user_id": "2070273977738559488",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": "ྀི",
-      "reporters": 0,
-      "published_at": 1785249311720,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "liannebown",
-      "x_user_id": "2070741275616112640",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": "Fun-loving.\n\nDora\n\n2026-07-28 22:05:15",
-      "reporters": 0,
-      "published_at": 1785249311450,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "yymoelbdcfcr1f",
-      "x_user_id": "2070274604656984064",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"破处\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249311394,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "alfredospaekut",
-      "x_user_id": "2072489829460324353",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249265765,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "bwlxhotywwb6g9",
-      "x_user_id": "2070272477973090304",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"同城\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785249230866,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "bennieemmemdhc",
-      "x_user_id": "2071005829315092480",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"炮友\" on display_name"
-      ],
-      "evidence_text": "88\n\n56",
-      "reporters": 0,
-      "published_at": 1785249229319,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "suzettefrezzo",
-      "x_user_id": "2071005823405375488",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"固炮\" on display_name"
-      ],
-      "evidence_text": "61\n\n53",
-      "reporters": 0,
-      "published_at": 1785249229318,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "leonzeloninwvl",
-      "x_user_id": "2071005830145609728",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"固炮\" on display_name"
-      ],
-      "evidence_text": "00\n\n70",
-      "reporters": 0,
-      "published_at": 1785249229311,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "deandreatwzq",
-      "x_user_id": "2071005821325213696",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"固炮\" on display_name"
-      ],
-      "evidence_text": "67\n\n93",
-      "reporters": 0,
-      "published_at": 1785249229306,
       "published_tier": "auto"
     }
   ]
