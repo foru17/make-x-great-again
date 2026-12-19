@@ -1,8 +1,22 @@
 {
   "schema": 1,
-  "generatedAt": 1797660022660,
+  "generatedAt": 1797681624986,
   "count": 50000,
   "list": [
+    {
+      "handle": "kispushpa",
+      "x_user_id": "426468701",
+      "verdict_label": "spam",
+      "confidence": 1,
+      "category": "crypto",
+      "reasons": [
+        "matched keyword rule \"返佣\" on display_name"
+      ],
+      "evidence_text": "哈哈换我早躺平了，哪还有精气神折腾",
+      "reporters": 0,
+      "published_at": 1797671970362,
+      "published_tier": "auto"
+    },
     {
       "handle": "gzhuang22878",
       "x_user_id": "1798538080733032448",
@@ -732863,20 +732877,6 @@
       "evidence_text": null,
       "reporters": 1,
       "published_at": 1785255844668,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "diane36fj6",
-      "x_user_id": "2071313311350829056",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"炮友\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785255652449,
       "published_tier": "auto"
     }
   ]
