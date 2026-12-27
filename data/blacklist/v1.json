@@ -1,8 +1,22 @@
 {
   "schema": 1,
-  "generatedAt": 1798286421618,
+  "generatedAt": 1798372822071,
   "count": 50000,
   "list": [
+    {
+      "handle": "acekeikabileace",
+      "x_user_id": "2324262646",
+      "verdict_label": "spam",
+      "confidence": 1,
+      "category": "crypto",
+      "reasons": [
+        "matched keyword rule \"返佣\" on display_name"
+      ],
+      "evidence_text": "五个月昂首挺胸，账单一来就低头了，这反差谁受得了，我跟你说，那老父亲一夜没睡的画面才是真正的后劲",
+      "reporters": 0,
+      "published_at": 1798335482451,
+      "published_tier": "auto"
+    },
     {
       "handle": "sandraplxin",
       "x_user_id": "2070084435563663360",
@@ -152437,10 +152451,10 @@
       "confidence": 0.95,
       "category": "porn",
       "reasons": [
-        "hard evidence P2/P4"
+        "reported"
       ],
-      "evidence_text": "@Gmf7wsy\n 这博主反差拉满🪐💎",
-      "reporters": 0,
+      "evidence_text": "是這個女主吧\n\nhttps://\nt.cn/AX8PKHPG",
+      "reporters": 1,
       "published_at": 1793165454523,
       "published_tier": "auto"
     },
@@ -732863,20 +732877,6 @@
       "evidence_text": "2026-07-29 05:48:09\n\nBus\n\nBuilder",
       "reporters": 0,
       "published_at": 1785277302007,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "nilaservatius",
-      "x_user_id": "2068566433953415168",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "crypto",
-      "reasons": [
-        "matched keyword rule \"高返\" on display_name"
-      ],
-      "evidence_text": "这比卖惨还狠 真离谱了",
-      "reporters": 0,
-      "published_at": 1785277097950,
       "published_tier": "auto"
     }
   ]
