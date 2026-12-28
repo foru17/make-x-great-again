@@ -1,8 +1,50 @@
 {
   "schema": 1,
-  "generatedAt": 1798372822071,
+  "generatedAt": 1798459224165,
   "count": 50000,
   "list": [
+    {
+      "handle": "sprincessmaqxmm",
+      "x_user_id": "2058398858531528705",
+      "verdict_label": "spam",
+      "confidence": 1,
+      "category": "crypto",
+      "reasons": [
+        "matched keyword rule \"返佣\" on display_name"
+      ],
+      "evidence_text": "看多了套路自然就免疫了",
+      "reporters": 0,
+      "published_at": 1798443532668,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "ebeckymalonuaxn",
+      "x_user_id": "2057095458418274304",
+      "verdict_label": "spam",
+      "confidence": 1,
+      "category": "crypto",
+      "reasons": [
+        "matched keyword rule \"返佣\" on display_name"
+      ],
+      "evidence_text": "组网前先测一遍延迟准没错",
+      "reporters": 0,
+      "published_at": 1798423983686,
+      "published_tier": "auto"
+    },
+    {
+      "handle": "xqueentiffay554",
+      "x_user_id": "2094054369658556416",
+      "verdict_label": "spam",
+      "confidence": 0.9,
+      "category": "marketing",
+      "reasons": [
+        "hard evidence P3"
+      ],
+      "evidence_text": "@GaryLau0101\n This has my attention. Feel free to DM me. 🔥",
+      "reporters": 0,
+      "published_at": 1798421402722,
+      "published_tier": "auto"
+    },
     {
       "handle": "acekeikabileace",
       "x_user_id": "2324262646",
@@ -732835,48 +732877,6 @@
       "evidence_text": "2026-07-29 05:48:56\n\nChloe\n\nMonitoring,",
       "reporters": 0,
       "published_at": 1785277302154,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "margarttisqdp",
-      "x_user_id": "2071009842798469122",
-      "verdict_label": "spam",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"资源\" on display_name"
-      ],
-      "evidence_text": null,
-      "reporters": 0,
-      "published_at": 1785277302151,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "rosenawhitni8b",
-      "x_user_id": "2071999486503612416",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"主页\" on display_name"
-      ],
-      "evidence_text": "2026-07-29 05:48:08\n\nBare\n\nSilly,",
-      "reporters": 0,
-      "published_at": 1785277302038,
-      "published_tier": "auto"
-    },
-    {
-      "handle": "ardathplue4x",
-      "x_user_id": "2071999337564143616",
-      "verdict_label": "porn_bot",
-      "confidence": 1,
-      "category": "porn",
-      "reasons": [
-        "matched keyword rule \"进群\" on display_name"
-      ],
-      "evidence_text": "2026-07-29 05:48:09\n\nBus\n\nBuilder",
-      "reporters": 0,
-      "published_at": 1785277302007,
       "published_tier": "auto"
     }
   ]
